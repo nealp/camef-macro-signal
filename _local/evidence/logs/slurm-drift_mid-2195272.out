@@ -1,0 +1,6 @@
+assets/checkpoints/CAMEF_SP500_Len35/best_model.pth gpt_block_max_abs=1.146e-03..1.927e-03 gpt_rms=2.252e-04 gpt_rel_l2=1.720e-03 moment_is_stage1=True
+assets/checkpoints/CAMEF_SP500_Len70/best_model.pth gpt_block_max_abs=1.373e-03..1.905e-03 gpt_rms=2.699e-04 gpt_rel_l2=2.062e-03 moment_is_stage1=True
+assets/checkpoints/CAMEF_SP500_Len140/best_model.pth gpt_block_max_abs=1.331e-03..3.053e-03 gpt_rms=2.720e-04 gpt_rel_l2=2.078e-03 moment_is_stage1=True
+runs/t35_notext_zip_s0_stage1/model/lastest_model.pth gpt_block_max_abs=1.847e-03..2.862e-03 gpt_rms=3.881e-04 gpt_rel_l2=2.964e-03 moment_is_stage1=True
+runs/t35_full_zip_s0_stage1/model/lastest_model.pth gpt_block_max_abs=2.325e-03..3.954e-03 gpt_rms=3.948e-04 gpt_rel_l2=3.015e-03 moment_is_stage1=True
+runs/t35_full_zip_s0_hf/model/lastest_model.pth gpt_block_max_abs=2.574e-03..4.639e-03 gpt_rms=4.705e-04 gpt_rel_l2=3.594e-03 moment_is_stage1=False

@@ -1,0 +1,32 @@
+{
+  "model": "timesfm-3",
+  "checkpoint_revision": "43046b85ec22d584a13f8098c2ed39c889e129c2",
+  "horizon": 35,
+  "inference_seconds": 4.576753375004046,
+  "scores": {
+    "price_only": {
+      "mse_batch_mean": 0.00033318785164574544,
+      "mae_batch_mean": 0.010640335573020543,
+      "mse_example_mean": 0.0003385166775249037,
+      "mae_example_mean": 0.010775265318881237,
+      "n": 305,
+      "n_batches": 31
+    },
+    "repeat_last_bar": {
+      "mse_batch_mean": 0.0003169213106842553,
+      "mae_batch_mean": 0.010222630915870905,
+      "mse_example_mean": 0.0003220608382776521,
+      "mae_example_mean": 0.010366059603451553,
+      "n": 305,
+      "n_batches": 31
+    },
+    "released_camef": {
+      "mse_batch_mean": 0.0004729724390061358,
+      "mae_batch_mean": 0.014953367893976853,
+      "mse_example_mean": 0.0004790087324040342,
+      "mae_example_mean": 0.01504232123446099,
+      "n": 305,
+      "n_batches": 31
+    }
+  }
+}

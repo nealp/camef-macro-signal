@@ -1,0 +1,24 @@
+{
+  "model": "chronos-2",
+  "horizon": 35,
+  "alpha_selected_on_validation": 0.01,
+  "validation_mse": 0.0002843708939489098,
+  "raw_validation_mse": 0.00030015839316109723,
+  "test": {
+    "mse_batch_mean": 0.0003248895424846979,
+    "mae_batch_mean": 0.010441059090716865,
+    "mse_example_mean": 0.00033013629772387547,
+    "mae_example_mean": 0.010582118491521277,
+    "n": 305,
+    "n_batches": 31
+  },
+  "raw_test": {
+    "mse_batch_mean": 0.00031119047827775473,
+    "mae_batch_mean": 0.010236770139329589,
+    "mse_example_mean": 0.0003162173718582972,
+    "mae_example_mean": 0.010376456795243625,
+    "n": 305,
+    "n_batches": 31
+  },
+  "seconds": 12.268221292004455
+}

@@ -1,0 +1,63 @@
+RUN mode=perm len=140 order=zip seed=2 init=- code=4bada28d9acfd64466a7474b96b583d53a00fb81 host=gypsum-gpu108 start=2026-11-24T04:35:32Z
+NVIDIA GeForce GTX 1080 Ti, 11264 MiB
+Data Loaded: TRAIN: 915, VALI: 306, TEST: 305 [split: by index (6:2:2, shuffle=False)]
+Some weights of RobertaModel were not initialized from the model checkpoint at /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/shared/hf_pinned/roberta-base and are newly initialized: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Loading weights from local directory
+Model loaded successfully from /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/assets/checkpoints/CAMEF_SP500_Len140/best_model.pth
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Token indices sequence length is longer than the specified maximum sequence length for this model (561 > 512). Running this sequence through the model will result in indexing errors
+Testing:   3%|▎         | 1/31 [00:16<08:16, 16.56s/it]Testing:   6%|▋         | 2/31 [00:23<05:14, 10.86s/it]Testing:  10%|▉         | 3/31 [00:30<04:17,  9.21s/it]Testing:  13%|█▎        | 4/31 [00:37<03:43,  8.28s/it]Testing:  16%|█▌        | 5/31 [00:44<03:25,  7.92s/it]Testing:  19%|█▉        | 6/31 [00:52<03:14,  7.79s/it]Testing:  23%|██▎       | 7/31 [00:59<03:02,  7.61s/it]Testing:  26%|██▌       | 8/31 [01:07<02:54,  7.57s/it]Testing:  29%|██▉       | 9/31 [01:14<02:45,  7.54s/it]Testing:  32%|███▏      | 10/31 [01:22<02:41,  7.69s/it]Testing:  35%|███▌      | 11/31 [01:30<02:34,  7.75s/it]Testing:  39%|███▊      | 12/31 [01:38<02:28,  7.81s/it]Testing:  42%|████▏     | 13/31 [01:46<02:19,  7.76s/it]Testing:  45%|████▌     | 14/31 [01:53<02:11,  7.71s/it]Testing:  48%|████▊     | 15/31 [02:00<02:01,  7.57s/it]Testing:  52%|█████▏    | 16/31 [02:08<01:53,  7.58s/it]Testing:  55%|█████▍    | 17/31 [02:15<01:43,  7.41s/it]Testing:  58%|█████▊    | 18/31 [02:23<01:38,  7.58s/it]Testing:  61%|██████▏   | 19/31 [02:31<01:33,  7.79s/it]Testing:  65%|██████▍   | 20/31 [02:39<01:25,  7.78s/it]Testing:  68%|██████▊   | 21/31 [02:47<01:18,  7.89s/it]Testing:  71%|███████   | 22/31 [02:55<01:11,  7.97s/it]Testing:  74%|███████▍  | 23/31 [03:03<01:03,  7.99s/it]Testing:  77%|███████▋  | 24/31 [03:12<00:58,  8.33s/it]Testing:  81%|████████  | 25/31 [03:21<00:50,  8.39s/it]Testing:  84%|████████▍ | 26/31 [03:29<00:41,  8.38s/it]Testing:  87%|████████▋ | 27/31 [03:37<00:32,  8.21s/it]Testing:  90%|█████████ | 28/31 [03:45<00:24,  8.18s/it]Testing:  94%|█████████▎| 29/31 [03:53<00:16,  8.01s/it]Testing:  97%|█████████▋| 30/31 [04:02<00:08,  8.34s/it]Testing: 100%|██████████| 31/31 [04:06<00:00,  7.11s/it]Testing: 100%|██████████| 31/31 [04:07<00:00,  7.97s/it]
+EXPORT {"upstream_mse": 0.0009377080185478182, "upstream_mae": 0.020656931961764085, "n": 305, "n_batches": 31, "eval_seconds": 247.2, "peak_gpu_mib": 4490.4}
+{
+ "model": {
+  "mse_batch_mean": 0.0009377080185478181,
+  "mae_batch_mean": 0.02065693196176409,
+  "mse_example_mean": 0.0009504520025983291,
+  "mae_example_mean": 0.0208221292510608,
+  "n": 305,
+  "n_batches": 31
+ },
+ "persistence_last_bar": {
+  "mse_batch_mean": 0.0005942549402151904,
+  "mae_batch_mean": 0.014285486045954391,
+  "mse_example_mean": 0.0006034833913350066,
+  "mae_example_mean": 0.014460561838998649,
+  "n": 305,
+  "n_batches": 31
+ },
+ "upstream_mse": 0.0009377080185478182,
+ "upstream_mae": 0.020656931961764085,
+ "abs_diff_mse_vs_upstream": 1.0842021724855044e-19,
+ "abs_diff_mae_vs_upstream": 3.469446951953614e-18,
+ "shapes": {
+  "pred": [
+   305,
+   4,
+   140
+  ],
+  "target": [
+   305,
+   4,
+   140
+  ],
+  "seq": [
+   305,
+   4,
+   140
+  ]
+ },
+ "by_event_type": {
+  "3": {
+   "n": 106,
+   "mse_example_mean": 0.0008293690379177857
+  },
+  "4": {
+   "n": 125,
+   "mse_example_mean": 0.0005486198415245045
+  },
+  "5": {
+   "n": 74,
+   "mse_example_mean": 0.0018026657105762434
+  }
+ }
+}

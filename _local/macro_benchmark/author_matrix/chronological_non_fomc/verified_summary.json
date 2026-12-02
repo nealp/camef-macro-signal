@@ -1,0 +1,118 @@
+[
+  {
+    "case": "bge-small_chronos-2_140",
+    "correct_mse": 0.01083364719264122,
+    "no_text_mse": 0.010836990650648243,
+    "mean_wrong_mse": 0.010852807167295243,
+    "comparisons": {
+      "no_text": {
+        "relative_pct": -0.030852273613635184,
+        "ci95_month_block": [
+          -0.5600116453135146,
+          0.4163373439748341
+        ]
+      },
+      "wrong_text_mean": {
+        "relative_pct": -0.176543951796726,
+        "ci95_month_block": [
+          -0.5810679473252236,
+          0.23905737467113639
+        ]
+      },
+      "persistence": {
+        "relative_pct": 0.92908231523956,
+        "ci95_month_block": [
+          -1.2507280026644296,
+          3.3728022871314685
+        ]
+      }
+    }
+  },
+  {
+    "case": "bge-small_timesfm-3_140",
+    "correct_mse": 0.0107446142577072,
+    "no_text_mse": 0.010762438289255922,
+    "mean_wrong_mse": 0.010781782951838044,
+    "comparisons": {
+      "no_text": {
+        "relative_pct": -0.16561332171832754,
+        "ci95_month_block": [
+          -1.5083878276505007,
+          1.02150778796588
+        ]
+      },
+      "wrong_text_mean": {
+        "relative_pct": -0.3447360635701502,
+        "ci95_month_block": [
+          -1.2046266809558457,
+          0.4896746267153646
+        ]
+      },
+      "persistence": {
+        "relative_pct": 0.09962827645317862,
+        "ci95_month_block": [
+          -4.150039874906197,
+          3.9611233715144705
+        ]
+      }
+    }
+  },
+  {
+    "case": "finbert_chronos-2_140",
+    "correct_mse": 0.010867056448953364,
+    "no_text_mse": 0.010836990650648243,
+    "mean_wrong_mse": 0.010863469949485186,
+    "comparisons": {
+      "no_text": {
+        "relative_pct": 0.2774367836454905,
+        "ci95_month_block": [
+          -0.3185559854744474,
+          0.8349077935501557
+        ]
+      },
+      "wrong_text_mean": {
+        "relative_pct": 0.03301430836422092,
+        "ci95_month_block": [
+          -0.5051886844220018,
+          0.48712266646587943
+        ]
+      },
+      "persistence": {
+        "relative_pct": 1.2403316591087066,
+        "ci95_month_block": [
+          -0.9862717220190977,
+          3.8217614217067464
+        ]
+      }
+    }
+  },
+  {
+    "case": "finbert_timesfm-3_140",
+    "correct_mse": 0.010794017854765465,
+    "no_text_mse": 0.010762438289255922,
+    "mean_wrong_mse": 0.01078743104475933,
+    "comparisons": {
+      "no_text": {
+        "relative_pct": 0.2934238939243716,
+        "ci95_month_block": [
+          -1.1236742371503388,
+          1.6426315926216084
+        ]
+      },
+      "wrong_text_mean": {
+        "relative_pct": 0.061060042736804654,
+        "ci95_month_block": [
+          -1.029508583802956,
+          0.9489283385333214
+        ]
+      },
+      "persistence": {
+        "relative_pct": 0.5598850695255342,
+        "ci95_month_block": [
+          -3.637009789374071,
+          4.442691778328844
+        ]
+      }
+    }
+  }
+]

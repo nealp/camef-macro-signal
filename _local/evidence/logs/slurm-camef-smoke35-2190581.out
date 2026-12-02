@@ -1,0 +1,55 @@
+RUN mode=smoke len=35 order=zip seed= init= code=49d1f55a4c9dceb2c8e81db943545b289bfe9957 host=gypsum-gpu130 start=2026-11-24T02:01:43Z
+NVIDIA GeForce GTX 1080 Ti, 11264 MiB
+Data Loaded: TRAIN: 916, VALI: 306, TEST: 305 [split: by index (6:2:2, shuffle=False)]
+Some weights of RobertaModel were not initialized from the model checkpoint at /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/shared/hf_pinned/roberta-base and are newly initialized: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Loading weights from local directory
+Model loaded successfully from /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/assets/checkpoints/CAMEF_SP500_Len35/best_model.pth
+Testing:   0%|          | 0/2 [00:00<?, ?it/s]Token indices sequence length is longer than the specified maximum sequence length for this model (684 > 512). Running this sequence through the model will result in indexing errors
+Testing:  50%|█████     | 1/2 [00:11<00:11, 11.70s/it]Testing: 100%|██████████| 2/2 [00:19<00:00,  9.23s/it]Testing: 100%|██████████| 2/2 [00:19<00:00,  9.67s/it]
+EXPORT {"upstream_mse": 0.0007086668116426687, "upstream_mae": 0.02130992992507355, "n": 20, "n_batches": 2, "eval_seconds": 19.4, "peak_gpu_mib": 4476.4}
+{
+ "model": {
+  "mse_batch_mean": 0.0007086668116426686,
+  "mae_batch_mean": 0.02130992992507355,
+  "mse_example_mean": 0.0007086668116426686,
+  "mae_example_mean": 0.021309929925073547,
+  "n": 20,
+  "n_batches": 2
+ },
+ "persistence_last_bar": {
+  "mse_batch_mean": 0.00043496864816249133,
+  "mae_batch_mean": 0.01572506903365327,
+  "mse_example_mean": 0.00043496864816249133,
+  "mae_example_mean": 0.01572506903365327,
+  "n": 20,
+  "n_batches": 2
+ },
+ "upstream_mse": 0.0007086668116426687,
+ "upstream_mae": 0.02130992992507355,
+ "abs_diff_mse_vs_upstream": 1.0842021724855044e-19,
+ "abs_diff_mae_vs_upstream": 0.0,
+ "shapes": {
+  "pred": [
+   20,
+   4,
+   35
+  ],
+  "target": [
+   20,
+   4,
+   35
+  ],
+  "seq": [
+   20,
+   4,
+   35
+  ]
+ },
+ "by_event_type": {
+  "1": {
+   "n": 20,
+   "mse_example_mean": 0.0007086668116426686
+  }
+ }
+}

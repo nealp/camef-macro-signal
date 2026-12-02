@@ -1,0 +1,73 @@
+{
+  "archive_sha256": "1ed2278b9ebc1fe1954af15d305168e0ac7f7b21db3bff0803d89c93cee6c545",
+  "horizon": 140,
+  "encoder": "ProsusAI/finbert",
+  "encoder_revision": "0bc2ac10dda6929bcb1f77ccc43c7ec5c424f031",
+  "backbone": "amazon/chronos-2",
+  "backbone_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "split": "Chronological date-grouped holdout, FOMC excluded",
+  "split_limitations": "Original retrospective summaries; other documents' availability at forecast time is unverified.",
+  "wrong_text_cross_two_year_period_counts": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "pooling": "masked mean",
+  "token_limit": 512,
+  "truncated_documents": 988,
+  "documents_checked_for_truncation": 1527,
+  "text_dimension_after_projection": 32,
+  "counts": [
+    836,
+    210,
+    185
+  ],
+  "validation_mse_and_alpha": {
+    "no_text": [
+      0.007403367225561664,
+      1000.0
+    ],
+    "correct_text": [
+      0.0073639113859780125,
+      1000.0
+    ]
+  },
+  "test_mse": {
+    "persistence": 0.010733920237978246,
+    "raw_backbone": 0.010883324808754032,
+    "no_text": 0.010836990650648241,
+    "correct_text": 0.010867056448953366,
+    "wrong_text_0": 0.010833964772441158,
+    "wrong_text_1": 0.010877395788746903,
+    "wrong_text_2": 0.010866282566614816,
+    "wrong_text_3": 0.010864302231318165,
+    "wrong_text_4": 0.010847225527460735,
+    "wrong_text_5": 0.010836203175799917,
+    "wrong_text_6": 0.010861027104131376,
+    "wrong_text_7": 0.010870873371121862,
+    "wrong_text_8": 0.010867682554232828,
+    "wrong_text_9": 0.010909742402984117
+  },
+  "validation_windows_removed_for_ohlc_match": 1,
+  "date_ranges": [
+    [
+      "20080104",
+      "20181212"
+    ],
+    [
+      "20190115",
+      "20211216"
+    ],
+    [
+      "20220120",
+      "20240411"
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "archive_sha256": "1ed2278b9ebc1fe1954af15d305168e0ac7f7b21db3bff0803d89c93cee6c545",
+  "horizon": 140,
+  "encoder": "BAAI/bge-small-en-v1.5",
+  "encoder_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "backbone": "amazon/chronos-2",
+  "backbone_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "split": "CAMEF README positional split",
+  "split_limitations": "Event types are unevenly distributed, dates overlap across splits, and document availability at forecast time is unverified.",
+  "wrong_text_cross_two_year_period_counts": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+  ],
+  "pooling": "CLS token",
+  "token_limit": 512,
+  "truncated_documents": 988,
+  "documents_checked_for_truncation": 1527,
+  "text_dimension_after_projection": 32,
+  "counts": [
+    915,
+    306,
+    305
+  ],
+  "validation_mse_and_alpha": {
+    "no_text": [
+      0.0005855735535984289,
+      100.0
+    ],
+    "correct_text": [
+      0.0006234890017129583,
+      1000.0
+    ]
+  },
+  "test_mse": {
+    "persistence": 0.0005942549402151904,
+    "raw_backbone": 0.0006024091155069419,
+    "no_text": 0.00056520161938422,
+    "correct_text": 0.0005878267902581405,
+    "wrong_text_0": 0.0006107545886788967,
+    "wrong_text_1": 0.0005968993987395251,
+    "wrong_text_2": 0.0006126300539368209,
+    "wrong_text_3": 0.0006019724125159059,
+    "wrong_text_4": 0.0005936833593751183,
+    "wrong_text_5": 0.0006060359797435118,
+    "wrong_text_6": 0.0006036490586820627,
+    "wrong_text_7": 0.0006097178672270742,
+    "wrong_text_8": 0.0005902877550435031,
+    "wrong_text_9": 0.0006027633390166001
+  },
+  "camef_reference_test_mse": {
+    "released_camef": 0.0008678698269153418,
+    "camef_full_30_epoch_seed_mean": 0.0012275011430960814,
+    "camef_notext_30_epoch_seed_mean": 0.0012922942613594025
+  }
+}

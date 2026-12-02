@@ -1,0 +1,1102 @@
+RUN mode=train len=70 order=zip seed=0 init=stage1 code=bd54bbf58ad8f2f19bb5a058bab7f202de6228f3 host=gypsum-gpu152 start=2026-11-24T07:09:41Z
+NVIDIA GeForce GTX 1080 Ti, 11264 MiB
+LAUNCH {"seed": 0, "listdir": "zip", "moment_init": "/scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/assets/derived/moment_stage1.pt", "script": "train.py", "argv": ["--bert-model", "/scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/shared/hf_pinned/roberta-base", "--gpt-model", "/scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/shared/hf_pinned/gpt2", "--moment-model", "/scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/shared/hf_pinned/MOMENT-1-large", "--event-dir", "data/event", "--series-dir", "data/series", "--series-id", "SP500", "--seq-len", "70", "--pred-len", "70", "--batch-size", "10", "--epochs", "10", "--output-path", "/scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model", "--shuffle"], "python": "3.11.9", "torch": "2.3.0+cu121", "cuda": "12.1", "gpu": "NVIDIA GeForce GTX 1080 Ti", "host": "gypsum-gpu152", "time": "2026-11-24 07:09:46 +0000"}
+Data Loaded: TRAIN: 916, VALI: 306, TEST: 305 [split: by index (6:2:2, shuffle=True)]
+Some weights of RobertaModel were not initialized from the model checkpoint at /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/shared/hf_pinned/roberta-base and are newly initialized: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Loading weights from local directory
+MOMENT_INIT /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/assets/derived/moment_stage1.pt
+Token indices sequence length is longer than the specified maximum sequence length for this model (619 > 512). Running this sequence through the model will result in indexing errors
+Step in Epoch: 1/10, loss: 1.7716295719146729
+Step in Epoch: 1/10, loss: 3.5917954444885254
+Step in Epoch: 1/10, loss: 2.6137940883636475
+Step in Epoch: 1/10, loss: 2.0919764041900635
+Step in Epoch: 1/10, loss: 2.473921775817871
+Step in Epoch: 1/10, loss: 2.7098026275634766
+Step in Epoch: 1/10, loss: 2.746793746948242
+Step in Epoch: 1/10, loss: 2.7987759113311768
+Step in Epoch: 1/10, loss: 2.75630521774292
+Step in Epoch: 1/10, loss: 2.382009983062744
+Step in Epoch: 1/10, loss: 2.351780414581299
+Step in Epoch: 1/10, loss: 2.6913914680480957
+Step in Epoch: 1/10, loss: 2.852893352508545
+Step in Epoch: 1/10, loss: 2.563422679901123
+Step in Epoch: 1/10, loss: 3.146902084350586
+Step in Epoch: 1/10, loss: 2.6430134773254395
+Step in Epoch: 1/10, loss: 2.829990863800049
+Step in Epoch: 1/10, loss: 2.844958782196045
+Step in Epoch: 1/10, loss: 3.0168075561523438
+Step in Epoch: 1/10, loss: 2.5078787803649902
+Step in Epoch: 1/10, loss: 2.4361495971679688
+Step in Epoch: 1/10, loss: 2.580826997756958
+Step in Epoch: 1/10, loss: 3.0029678344726562
+Step in Epoch: 1/10, loss: 3.012279987335205
+Step in Epoch: 1/10, loss: 2.9240963459014893
+Step in Epoch: 1/10, loss: 2.9313063621520996
+Step in Epoch: 1/10, loss: 3.032601833343506
+Step in Epoch: 1/10, loss: 3.151376724243164
+Step in Epoch: 1/10, loss: 3.1620707511901855
+Step in Epoch: 1/10, loss: 2.2823550701141357
+Step in Epoch: 1/10, loss: 4.726519584655762
+Step in Epoch: 1/10, loss: 2.417048454284668
+Step in Epoch: 1/10, loss: 3.215353012084961
+Step in Epoch: 1/10, loss: 3.11965274810791
+Step in Epoch: 1/10, loss: 3.0110645294189453
+Step in Epoch: 1/10, loss: 2.259610176086426
+Step in Epoch: 1/10, loss: 2.9864754676818848
+Step in Epoch: 1/10, loss: 2.9696240425109863
+Step in Epoch: 1/10, loss: 3.129260540008545
+Step in Epoch: 1/10, loss: 3.7709250450134277
+Step in Epoch: 1/10, loss: 2.036039352416992
+Step in Epoch: 1/10, loss: 3.597984790802002
+Step in Epoch: 1/10, loss: 2.5926284790039062
+Step in Epoch: 1/10, loss: 2.8299245834350586
+Step in Epoch: 1/10, loss: 3.1091322898864746
+Step in Epoch: 1/10, loss: 2.430722951889038
+Step in Epoch: 1/10, loss: 3.3176727294921875
+Step in Epoch: 1/10, loss: 4.316145896911621
+Step in Epoch: 1/10, loss: 2.5052013397216797
+Step in Epoch: 1/10, loss: 2.5081796646118164
+Step in Epoch: 1/10, loss: 3.302185297012329
+Step in Epoch: 1/10, loss: 2.2669382095336914
+Step in Epoch: 1/10, loss: 2.209299325942993
+Step in Epoch: 1/10, loss: 3.115589141845703
+Step in Epoch: 1/10, loss: 3.479947090148926
+Step in Epoch: 1/10, loss: 2.6478328704833984
+Step in Epoch: 1/10, loss: 1.8897496461868286
+Step in Epoch: 1/10, loss: 2.193958282470703
+Step in Epoch: 1/10, loss: 2.263854503631592
+Step in Epoch: 1/10, loss: 3.2274155616760254
+Step in Epoch: 1/10, loss: 2.253227710723877
+Step in Epoch: 1/10, loss: 2.931313991546631
+Step in Epoch: 1/10, loss: 2.3786439895629883
+Step in Epoch: 1/10, loss: 1.878354787826538
+Step in Epoch: 1/10, loss: 2.473313331604004
+Step in Epoch: 1/10, loss: 2.470860004425049
+Step in Epoch: 1/10, loss: 3.285395622253418
+Step in Epoch: 1/10, loss: 2.292701244354248
+Step in Epoch: 1/10, loss: 2.494597911834717
+Step in Epoch: 1/10, loss: 2.4643774032592773
+Step in Epoch: 1/10, loss: 2.3316917419433594
+Step in Epoch: 1/10, loss: 1.704490065574646
+Step in Epoch: 1/10, loss: 3.3999722003936768
+Step in Epoch: 1/10, loss: 2.6046249866485596
+Step in Epoch: 1/10, loss: 2.51617169380188
+Step in Epoch: 1/10, loss: 2.3144946098327637
+Step in Epoch: 1/10, loss: 2.2635607719421387
+Step in Epoch: 1/10, loss: 3.2896251678466797
+Step in Epoch: 1/10, loss: 2.7232775688171387
+Step in Epoch: 1/10, loss: 3.6299290657043457
+Step in Epoch: 1/10, loss: 2.213819742202759
+Step in Epoch: 1/10, loss: 2.136544704437256
+Step in Epoch: 1/10, loss: 1.8342926502227783
+Step in Epoch: 1/10, loss: 2.164400100708008
+Step in Epoch: 1/10, loss: 2.003279209136963
+Step in Epoch: 1/10, loss: 2.1539220809936523
+Step in Epoch: 1/10, loss: 3.1208505630493164
+Step in Epoch: 1/10, loss: 2.582625389099121
+Step in Epoch: 1/10, loss: 1.8151257038116455
+Step in Epoch: 1/10, loss: 2.4744575023651123
+Step in Epoch: 1/10, loss: 2.963188886642456
+Step in Epoch: 1/10, loss: 3.0259971618652344
+Epoch: 1/10, loss: 2.712358031583869
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:09<04:58,  9.94s/it]Testing:   6%|▋         | 2/31 [00:16<03:52,  8.02s/it]Testing:  10%|▉         | 3/31 [00:24<03:37,  7.75s/it]Testing:  13%|█▎        | 4/31 [00:31<03:24,  7.58s/it]Testing:  16%|█▌        | 5/31 [00:39<03:24,  7.87s/it]Testing:  19%|█▉        | 6/31 [00:47<03:19,  8.00s/it]Testing:  23%|██▎       | 7/31 [00:56<03:16,  8.17s/it]Testing:  26%|██▌       | 8/31 [01:03<03:02,  7.95s/it]Testing:  29%|██▉       | 9/31 [01:10<02:48,  7.64s/it]Testing:  32%|███▏      | 10/31 [01:18<02:41,  7.67s/it]Testing:  35%|███▌      | 11/31 [01:26<02:31,  7.59s/it]Testing:  39%|███▊      | 12/31 [01:33<02:25,  7.64s/it]Testing:  42%|████▏     | 13/31 [01:41<02:19,  7.76s/it]Testing:  45%|████▌     | 14/31 [01:49<02:08,  7.59s/it]Testing:  48%|████▊     | 15/31 [01:56<02:01,  7.58s/it]Testing:  52%|█████▏    | 16/31 [02:04<01:53,  7.56s/it]Testing:  55%|█████▍    | 17/31 [02:12<01:47,  7.69s/it]Testing:  58%|█████▊    | 18/31 [02:19<01:38,  7.56s/it]Testing:  61%|██████▏   | 19/31 [02:27<01:32,  7.72s/it]Testing:  65%|██████▍   | 20/31 [02:35<01:24,  7.67s/it]Testing:  68%|██████▊   | 21/31 [02:42<01:16,  7.64s/it]Testing:  71%|███████   | 22/31 [02:50<01:09,  7.77s/it]Testing:  74%|███████▍  | 23/31 [02:58<01:02,  7.82s/it]Testing:  77%|███████▋  | 24/31 [03:06<00:54,  7.75s/it]Testing:  81%|████████  | 25/31 [03:13<00:46,  7.68s/it]Testing:  84%|████████▍ | 26/31 [03:22<00:40,  8.00s/it]Testing:  87%|████████▋ | 27/31 [03:30<00:31,  7.87s/it]Testing:  90%|█████████ | 28/31 [03:37<00:23,  7.87s/it]Testing:  94%|█████████▎| 29/31 [03:45<00:15,  7.79s/it]Testing:  97%|█████████▋| 30/31 [03:54<00:08,  8.07s/it]Testing: 100%|██████████| 31/31 [03:59<00:00,  7.21s/it]Testing: 100%|██████████| 31/31 [03:59<00:00,  7.73s/it]
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:09<04:46,  9.55s/it]Testing:   6%|▋         | 2/31 [00:17<04:04,  8.43s/it]Testing:  10%|▉         | 3/31 [00:25<03:50,  8.22s/it]Testing:  13%|█▎        | 4/31 [00:32<03:35,  7.99s/it]Testing:  16%|█▌        | 5/31 [00:39<03:18,  7.63s/it]Testing:  19%|█▉        | 6/31 [00:47<03:08,  7.55s/it]Testing:  23%|██▎       | 7/31 [00:55<03:08,  7.87s/it]Testing:  26%|██▌       | 8/31 [01:03<02:59,  7.82s/it]Testing:  29%|██▉       | 9/31 [01:11<02:50,  7.75s/it]Testing:  32%|███▏      | 10/31 [01:18<02:43,  7.80s/it]Testing:  35%|███▌      | 11/31 [01:26<02:32,  7.64s/it]Testing:  39%|███▊      | 12/31 [01:33<02:22,  7.53s/it]Testing:  42%|████▏     | 13/31 [01:41<02:16,  7.60s/it]Testing:  45%|████▌     | 14/31 [01:49<02:12,  7.78s/it]Testing:  48%|████▊     | 15/31 [01:57<02:05,  7.86s/it]Testing:  52%|█████▏    | 16/31 [02:05<01:57,  7.83s/it]Testing:  55%|█████▍    | 17/31 [02:12<01:47,  7.67s/it]Testing:  58%|█████▊    | 18/31 [02:19<01:38,  7.54s/it]Testing:  61%|██████▏   | 19/31 [02:27<01:30,  7.55s/it]Testing:  65%|██████▍   | 20/31 [02:34<01:21,  7.44s/it]Testing:  68%|██████▊   | 21/31 [02:41<01:13,  7.32s/it]Testing:  71%|███████   | 22/31 [02:49<01:06,  7.37s/it]Testing:  74%|███████▍  | 23/31 [02:55<00:57,  7.13s/it]Testing:  77%|███████▋  | 24/31 [03:03<00:50,  7.22s/it]Testing:  81%|████████  | 25/31 [03:10<00:43,  7.19s/it]Testing:  84%|████████▍ | 26/31 [03:17<00:36,  7.35s/it]Testing:  87%|████████▋ | 27/31 [03:25<00:29,  7.38s/it]Testing:  90%|█████████ | 28/31 [03:32<00:22,  7.33s/it]Testing:  94%|█████████▎| 29/31 [03:39<00:14,  7.34s/it]Testing:  97%|█████████▋| 30/31 [03:48<00:07,  7.63s/it]Testing: 100%|██████████| 31/31 [03:51<00:00,  6.43s/it]Testing: 100%|██████████| 31/31 [03:52<00:00,  7.49s/it]
+Vali Combined Loss: 2.2144689009737104, Vali MSE Loss: 0.6372732019536069, Vali MAE Loss: 0.5747077242379592, Vali Contrastive Loss: 1.0024879747821438
+Test Combined loss: 2.2176918466199718, Test MSE Loss: 0.6328365593137325, Test MAE Loss: 0.5823814215203339, Test Contrastive Loss: 1.0024738657859065
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/best_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+Saving Best Model @ iter1: Vali Combined Loss: 2.2144689009737104, Vali MSE Loss: 0.6372732019536069, Vali MAE Loss: 0.5747077242379592
+Test Combined loss: 2.2176918466199718, Test MSE Loss: 0.6328365593137325, Test MAE Loss: 0.5823814215203339
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/lastest_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+Step in Epoch: 2/10, loss: 1.6066079139709473
+Step in Epoch: 2/10, loss: 2.880403757095337
+Step in Epoch: 2/10, loss: 2.3052401542663574
+Step in Epoch: 2/10, loss: 1.6194976568222046
+Step in Epoch: 2/10, loss: 1.8786044120788574
+Step in Epoch: 2/10, loss: 1.979258418083191
+Step in Epoch: 2/10, loss: 2.1302528381347656
+Step in Epoch: 2/10, loss: 2.3299193382263184
+Step in Epoch: 2/10, loss: 2.411271095275879
+Step in Epoch: 2/10, loss: 1.3438234329223633
+Step in Epoch: 2/10, loss: 1.683544397354126
+Step in Epoch: 2/10, loss: 1.9193730354309082
+Step in Epoch: 2/10, loss: 1.8871866464614868
+Step in Epoch: 2/10, loss: 2.170426845550537
+Step in Epoch: 2/10, loss: 2.3520898818969727
+Step in Epoch: 2/10, loss: 2.3501555919647217
+Step in Epoch: 2/10, loss: 2.354170322418213
+Step in Epoch: 2/10, loss: 2.323198080062866
+Step in Epoch: 2/10, loss: 2.6832733154296875
+Step in Epoch: 2/10, loss: 1.8896417617797852
+Step in Epoch: 2/10, loss: 2.0725131034851074
+Step in Epoch: 2/10, loss: 1.712973713874817
+Step in Epoch: 2/10, loss: 2.4342846870422363
+Step in Epoch: 2/10, loss: 2.128924608230591
+Step in Epoch: 2/10, loss: 2.113776683807373
+Step in Epoch: 2/10, loss: 1.9304720163345337
+Step in Epoch: 2/10, loss: 2.396827220916748
+Step in Epoch: 2/10, loss: 2.3181238174438477
+Step in Epoch: 2/10, loss: 2.8961665630340576
+Step in Epoch: 2/10, loss: 2.195740222930908
+Step in Epoch: 2/10, loss: 3.9568581581115723
+Step in Epoch: 2/10, loss: 1.2642536163330078
+Step in Epoch: 2/10, loss: 2.1235432624816895
+Step in Epoch: 2/10, loss: 2.642838716506958
+Step in Epoch: 2/10, loss: 2.265446424484253
+Step in Epoch: 2/10, loss: 1.507035493850708
+Step in Epoch: 2/10, loss: 2.320310115814209
+Step in Epoch: 2/10, loss: 2.0294346809387207
+Step in Epoch: 2/10, loss: 2.5132055282592773
+Step in Epoch: 2/10, loss: 3.143232822418213
+Step in Epoch: 2/10, loss: 1.4802042245864868
+Step in Epoch: 2/10, loss: 2.7849478721618652
+Step in Epoch: 2/10, loss: 1.8772656917572021
+Step in Epoch: 2/10, loss: 1.9503576755523682
+Step in Epoch: 2/10, loss: 2.414135456085205
+Step in Epoch: 2/10, loss: 1.2214351892471313
+Step in Epoch: 2/10, loss: 2.497830867767334
+Step in Epoch: 2/10, loss: 3.8343892097473145
+Step in Epoch: 2/10, loss: 1.5887298583984375
+Step in Epoch: 2/10, loss: 1.9742658138275146
+Step in Epoch: 2/10, loss: 2.4365382194519043
+Step in Epoch: 2/10, loss: 1.843575119972229
+Step in Epoch: 2/10, loss: 1.6845166683197021
+Step in Epoch: 2/10, loss: 2.3786699771881104
+Step in Epoch: 2/10, loss: 2.500368595123291
+Step in Epoch: 2/10, loss: 1.964694619178772
+Step in Epoch: 2/10, loss: 1.26724112033844
+Step in Epoch: 2/10, loss: 1.514765739440918
+Step in Epoch: 2/10, loss: 1.72137451171875
+Step in Epoch: 2/10, loss: 2.57441782951355
+Step in Epoch: 2/10, loss: 1.726712942123413
+Step in Epoch: 2/10, loss: 2.3087282180786133
+Step in Epoch: 2/10, loss: 1.7020900249481201
+Step in Epoch: 2/10, loss: 1.573423981666565
+Step in Epoch: 2/10, loss: 1.7739708423614502
+Step in Epoch: 2/10, loss: 1.8438849449157715
+Step in Epoch: 2/10, loss: 2.267627716064453
+Step in Epoch: 2/10, loss: 1.4672825336456299
+Step in Epoch: 2/10, loss: 1.571706771850586
+Step in Epoch: 2/10, loss: 1.6587836742401123
+Step in Epoch: 2/10, loss: 1.5231996774673462
+Step in Epoch: 2/10, loss: 1.1195236444473267
+Step in Epoch: 2/10, loss: 2.119387149810791
+Step in Epoch: 2/10, loss: 1.740722417831421
+Step in Epoch: 2/10, loss: 1.4411215782165527
+Step in Epoch: 2/10, loss: 1.5243096351623535
+Step in Epoch: 2/10, loss: 1.3634170293807983
+Step in Epoch: 2/10, loss: 1.7962757349014282
+Step in Epoch: 2/10, loss: 1.4560091495513916
+Step in Epoch: 2/10, loss: 1.9127943515777588
+Step in Epoch: 2/10, loss: 1.2959372997283936
+Step in Epoch: 2/10, loss: 1.2683970928192139
+Step in Epoch: 2/10, loss: 1.2092220783233643
+Step in Epoch: 2/10, loss: 1.2811493873596191
+Step in Epoch: 2/10, loss: 1.2426745891571045
+Step in Epoch: 2/10, loss: 1.289133906364441
+Step in Epoch: 2/10, loss: 1.5154094696044922
+Step in Epoch: 2/10, loss: 1.348257303237915
+Step in Epoch: 2/10, loss: 1.1661242246627808
+Step in Epoch: 2/10, loss: 1.3438698053359985
+Step in Epoch: 2/10, loss: 1.4857025146484375
+Step in Epoch: 2/10, loss: 1.390620231628418
+Epoch: 2/10, loss: 1.9489249405653581
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:10<05:14, 10.49s/it]Testing:   6%|▋         | 2/31 [00:17<04:02,  8.37s/it]Testing:  10%|▉         | 3/31 [00:25<03:46,  8.08s/it]Testing:  13%|█▎        | 4/31 [00:32<03:30,  7.80s/it]Testing:  16%|█▌        | 5/31 [00:40<03:25,  7.90s/it]Testing:  19%|█▉        | 6/31 [00:48<03:20,  8.03s/it]Testing:  23%|██▎       | 7/31 [00:57<03:14,  8.08s/it]Testing:  26%|██▌       | 8/31 [01:04<02:59,  7.82s/it]Testing:  29%|██▉       | 9/31 [01:11<02:45,  7.52s/it]Testing:  32%|███▏      | 10/31 [01:19<02:42,  7.72s/it]Testing:  35%|███▌      | 11/31 [01:27<02:34,  7.73s/it]Testing:  39%|███▊      | 12/31 [01:35<02:28,  7.80s/it]Testing:  42%|████▏     | 13/31 [01:43<02:22,  7.91s/it]Testing:  45%|████▌     | 14/31 [01:50<02:10,  7.67s/it]Testing:  48%|████▊     | 15/31 [01:57<02:02,  7.63s/it]Testing:  52%|█████▏    | 16/31 [02:05<01:55,  7.71s/it]Testing:  55%|█████▍    | 17/31 [02:13<01:49,  7.82s/it]Testing:  58%|█████▊    | 18/31 [02:21<01:39,  7.66s/it]Testing:  61%|██████▏   | 19/31 [02:29<01:34,  7.84s/it]Testing:  65%|██████▍   | 20/31 [02:37<01:26,  7.89s/it]Testing:  68%|██████▊   | 21/31 [02:44<01:17,  7.74s/it]Testing:  71%|███████   | 22/31 [02:52<01:10,  7.81s/it]Testing:  74%|███████▍  | 23/31 [03:00<01:03,  7.93s/it]Testing:  77%|███████▋  | 24/31 [03:08<00:55,  7.86s/it]Testing:  81%|████████  | 25/31 [03:16<00:46,  7.80s/it]Testing:  84%|████████▍ | 26/31 [03:24<00:39,  7.97s/it]Testing:  87%|████████▋ | 27/31 [03:32<00:31,  7.84s/it]Testing:  90%|█████████ | 28/31 [03:40<00:23,  7.96s/it]Testing:  94%|█████████▎| 29/31 [03:47<00:15,  7.78s/it]Testing:  97%|█████████▋| 30/31 [03:55<00:07,  7.79s/it]Testing: 100%|██████████| 31/31 [04:00<00:00,  6.86s/it]Testing: 100%|██████████| 31/31 [04:00<00:00,  7.76s/it]
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:09<04:51,  9.72s/it]Testing:   6%|▋         | 2/31 [00:17<04:09,  8.61s/it]Testing:  10%|▉         | 3/31 [00:25<03:47,  8.12s/it]Testing:  13%|█▎        | 4/31 [00:32<03:33,  7.92s/it]Testing:  16%|█▌        | 5/31 [00:39<03:14,  7.49s/it]Testing:  19%|█▉        | 6/31 [00:47<03:09,  7.58s/it]Testing:  23%|██▎       | 7/31 [00:55<03:07,  7.81s/it]Testing:  26%|██▌       | 8/31 [01:03<02:58,  7.76s/it]Testing:  29%|██▉       | 9/31 [01:10<02:47,  7.64s/it]Testing:  32%|███▏      | 10/31 [01:18<02:45,  7.86s/it]Testing:  35%|███▌      | 11/31 [01:26<02:34,  7.71s/it]Testing:  39%|███▊      | 12/31 [01:33<02:22,  7.50s/it]Testing:  42%|████▏     | 13/31 [01:40<02:15,  7.52s/it]Testing:  45%|████▌     | 14/31 [01:48<02:09,  7.59s/it]Testing:  48%|████▊     | 15/31 [01:56<02:04,  7.76s/it]Testing:  52%|█████▏    | 16/31 [02:04<01:57,  7.83s/it]Testing:  55%|█████▍    | 17/31 [02:11<01:45,  7.52s/it]Testing:  58%|█████▊    | 18/31 [02:18<01:37,  7.47s/it]Testing:  61%|██████▏   | 19/31 [02:26<01:29,  7.46s/it]Testing:  65%|██████▍   | 20/31 [02:33<01:20,  7.36s/it]Testing:  68%|██████▊   | 21/31 [02:40<01:12,  7.28s/it]Testing:  71%|███████   | 22/31 [02:47<01:05,  7.28s/it]Testing:  74%|███████▍  | 23/31 [02:54<00:55,  6.97s/it]Testing:  77%|███████▋  | 24/31 [03:01<00:49,  7.00s/it]Testing:  81%|████████  | 25/31 [03:08<00:42,  7.02s/it]Testing:  84%|████████▍ | 26/31 [03:15<00:35,  7.13s/it]Testing:  87%|████████▋ | 27/31 [03:22<00:28,  7.20s/it]Testing:  90%|█████████ | 28/31 [03:30<00:21,  7.20s/it]Testing:  94%|█████████▎| 29/31 [03:37<00:14,  7.26s/it]Testing:  97%|█████████▋| 30/31 [03:45<00:07,  7.48s/it]Testing: 100%|██████████| 31/31 [03:49<00:00,  6.32s/it]Testing: 100%|██████████| 31/31 [03:49<00:00,  7.40s/it]
+Vali Combined Loss: 1.3007904090823745, Vali MSE Loss: 0.09958748288459729, Vali MAE Loss: 0.19885913312861467, Vali Contrastive Loss: 1.0023437930691628
+Test Combined loss: 1.2971369493121925, Test MSE Loss: 0.09707799902492416, Test MAE Loss: 0.1977263744277062, Test Contrastive Loss: 1.002332575859562
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/best_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+Saving Best Model @ iter2: Vali Combined Loss: 1.3007904090823745, Vali MSE Loss: 0.09958748288459729, Vali MAE Loss: 0.19885913312861467
+Test Combined loss: 1.2971369493121925, Test MSE Loss: 0.09707799902492416, Test MAE Loss: 0.1977263744277062
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/lastest_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+Step in Epoch: 3/10, loss: 1.2066712379455566
+Step in Epoch: 3/10, loss: 1.3590716123580933
+Step in Epoch: 3/10, loss: 1.3089118003845215
+Step in Epoch: 3/10, loss: 1.1462953090667725
+Step in Epoch: 3/10, loss: 1.2292307615280151
+Step in Epoch: 3/10, loss: 1.186051607131958
+Step in Epoch: 3/10, loss: 1.2244797945022583
+Step in Epoch: 3/10, loss: 1.2947204113006592
+Step in Epoch: 3/10, loss: 1.2712106704711914
+Step in Epoch: 3/10, loss: 1.0807163715362549
+Step in Epoch: 3/10, loss: 1.1768486499786377
+Step in Epoch: 3/10, loss: 1.2096797227859497
+Step in Epoch: 3/10, loss: 1.1493887901306152
+Step in Epoch: 3/10, loss: 1.186861276626587
+Step in Epoch: 3/10, loss: 1.2087713479995728
+Step in Epoch: 3/10, loss: 1.2370661497116089
+Step in Epoch: 3/10, loss: 1.2081561088562012
+Step in Epoch: 3/10, loss: 1.1717077493667603
+Step in Epoch: 3/10, loss: 1.285201907157898
+Step in Epoch: 3/10, loss: 1.1425681114196777
+Step in Epoch: 3/10, loss: 1.1953767538070679
+Step in Epoch: 3/10, loss: 1.0989420413970947
+Step in Epoch: 3/10, loss: 1.2260221242904663
+Step in Epoch: 3/10, loss: 1.1969255208969116
+Step in Epoch: 3/10, loss: 1.1833930015563965
+Step in Epoch: 3/10, loss: 1.1615737676620483
+Step in Epoch: 3/10, loss: 1.2064855098724365
+Step in Epoch: 3/10, loss: 1.195884346961975
+Step in Epoch: 3/10, loss: 1.2643499374389648
+Step in Epoch: 3/10, loss: 1.1203804016113281
+Step in Epoch: 3/10, loss: 1.3400120735168457
+Step in Epoch: 3/10, loss: 1.1032140254974365
+Step in Epoch: 3/10, loss: 1.167050838470459
+Step in Epoch: 3/10, loss: 1.2219655513763428
+Step in Epoch: 3/10, loss: 1.160220980644226
+Step in Epoch: 3/10, loss: 1.138285756111145
+Step in Epoch: 3/10, loss: 1.1750359535217285
+Step in Epoch: 3/10, loss: 1.1064382791519165
+Step in Epoch: 3/10, loss: 1.1292672157287598
+Step in Epoch: 3/10, loss: 1.155995488166809
+Step in Epoch: 3/10, loss: 1.1148712635040283
+Step in Epoch: 3/10, loss: 1.1759284734725952
+Step in Epoch: 3/10, loss: 1.0610036849975586
+Step in Epoch: 3/10, loss: 1.0975345373153687
+Step in Epoch: 3/10, loss: 1.1288890838623047
+Step in Epoch: 3/10, loss: 1.1151278018951416
+Step in Epoch: 3/10, loss: 1.1913565397262573
+Step in Epoch: 3/10, loss: 1.2926561832427979
+Step in Epoch: 3/10, loss: 1.0899527072906494
+Step in Epoch: 3/10, loss: 1.0978777408599854
+Step in Epoch: 3/10, loss: 1.109732747077942
+Step in Epoch: 3/10, loss: 1.082267165184021
+Step in Epoch: 3/10, loss: 1.0744705200195312
+Step in Epoch: 3/10, loss: 1.0874444246292114
+Step in Epoch: 3/10, loss: 1.1046513319015503
+Step in Epoch: 3/10, loss: 1.0726509094238281
+Step in Epoch: 3/10, loss: 1.0821424722671509
+Step in Epoch: 3/10, loss: 1.056963324546814
+Step in Epoch: 3/10, loss: 1.059833288192749
+Step in Epoch: 3/10, loss: 1.0839778184890747
+Step in Epoch: 3/10, loss: 1.1231650114059448
+Step in Epoch: 3/10, loss: 1.0977805852890015
+Step in Epoch: 3/10, loss: 1.0491613149642944
+Step in Epoch: 3/10, loss: 1.0878262519836426
+Step in Epoch: 3/10, loss: 1.0928071737289429
+Step in Epoch: 3/10, loss: 1.093650460243225
+Step in Epoch: 3/10, loss: 1.0676047801971436
+Step in Epoch: 3/10, loss: 1.0669100284576416
+Step in Epoch: 3/10, loss: 1.0576444864273071
+Step in Epoch: 3/10, loss: 1.081263780593872
+Step in Epoch: 3/10, loss: 1.0738099813461304
+Step in Epoch: 3/10, loss: 1.0390843152999878
+Step in Epoch: 3/10, loss: 1.2116886377334595
+Step in Epoch: 3/10, loss: 1.1409777402877808
+Step in Epoch: 3/10, loss: 1.0772709846496582
+Step in Epoch: 3/10, loss: 1.0958147048950195
+Step in Epoch: 3/10, loss: 1.0792229175567627
+Step in Epoch: 3/10, loss: 1.102758526802063
+Step in Epoch: 3/10, loss: 1.0646069049835205
+Step in Epoch: 3/10, loss: 1.1169863939285278
+Step in Epoch: 3/10, loss: 1.09403395652771
+Step in Epoch: 3/10, loss: 1.080245018005371
+Step in Epoch: 3/10, loss: 1.05043625831604
+Step in Epoch: 3/10, loss: 1.0676251649856567
+Step in Epoch: 3/10, loss: 1.0638234615325928
+Step in Epoch: 3/10, loss: 1.0690696239471436
+Step in Epoch: 3/10, loss: 1.060402750968933
+Step in Epoch: 3/10, loss: 1.0581567287445068
+Step in Epoch: 3/10, loss: 1.0322383642196655
+Step in Epoch: 3/10, loss: 1.0798660516738892
+Step in Epoch: 3/10, loss: 1.1506378650665283
+Step in Epoch: 3/10, loss: 1.0876219272613525
+Epoch: 3/10, loss: 1.1383038383463155
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:09<04:58,  9.96s/it]Testing:   6%|▋         | 2/31 [00:16<03:50,  7.95s/it]Testing:  10%|▉         | 3/31 [00:23<03:29,  7.49s/it]Testing:  13%|█▎        | 4/31 [00:30<03:13,  7.17s/it]Testing:  16%|█▌        | 5/31 [00:37<03:11,  7.36s/it]Testing:  19%|█▉        | 6/31 [00:45<03:05,  7.43s/it]Testing:  23%|██▎       | 7/31 [00:53<02:59,  7.50s/it]Testing:  26%|██▌       | 8/31 [00:59<02:47,  7.29s/it]Testing:  29%|██▉       | 9/31 [01:06<02:34,  7.01s/it]Testing:  32%|███▏      | 10/31 [01:13<02:28,  7.08s/it]Testing:  35%|███▌      | 11/31 [01:20<02:22,  7.11s/it]Testing:  39%|███▊      | 12/31 [01:27<02:15,  7.11s/it]Testing:  42%|████▏     | 13/31 [01:35<02:11,  7.32s/it]Testing:  45%|████▌     | 14/31 [01:42<02:00,  7.10s/it]Testing:  48%|████▊     | 15/31 [01:48<01:52,  7.00s/it]Testing:  52%|█████▏    | 16/31 [01:56<01:46,  7.07s/it]Testing:  55%|█████▍    | 17/31 [02:03<01:41,  7.23s/it]Testing:  58%|█████▊    | 18/31 [02:10<01:33,  7.20s/it]Testing:  61%|██████▏   | 19/31 [02:18<01:29,  7.43s/it]Testing:  65%|██████▍   | 20/31 [02:26<01:22,  7.48s/it]Testing:  68%|██████▊   | 21/31 [02:33<01:14,  7.42s/it]Testing:  71%|███████   | 22/31 [02:41<01:08,  7.57s/it]Testing:  74%|███████▍  | 23/31 [02:48<00:59,  7.47s/it]Testing:  77%|███████▋  | 24/31 [02:56<00:51,  7.39s/it]Testing:  81%|████████  | 25/31 [03:03<00:44,  7.36s/it]Testing:  84%|████████▍ | 26/31 [03:11<00:37,  7.55s/it]Testing:  87%|████████▋ | 27/31 [03:18<00:29,  7.41s/it]Testing:  90%|█████████ | 28/31 [03:25<00:22,  7.43s/it]Testing:  94%|█████████▎| 29/31 [03:32<00:14,  7.16s/it]Testing:  97%|█████████▋| 30/31 [03:39<00:07,  7.17s/it]Testing: 100%|██████████| 31/31 [03:44<00:00,  6.43s/it]Testing: 100%|██████████| 31/31 [03:44<00:00,  7.25s/it]
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:09<04:42,  9.43s/it]Testing:   6%|▋         | 2/31 [00:16<04:00,  8.29s/it]Testing:  10%|▉         | 3/31 [00:24<03:37,  7.75s/it]Testing:  13%|█▎        | 4/31 [00:31<03:22,  7.52s/it]Testing:  16%|█▌        | 5/31 [00:37<03:06,  7.17s/it]Testing:  19%|█▉        | 6/31 [00:44<02:59,  7.19s/it]Testing:  23%|██▎       | 7/31 [00:52<02:55,  7.33s/it]Testing:  26%|██▌       | 8/31 [00:59<02:45,  7.21s/it]Testing:  29%|██▉       | 9/31 [01:06<02:36,  7.13s/it]Testing:  32%|███▏      | 10/31 [01:13<02:30,  7.18s/it]Testing:  35%|███▌      | 11/31 [01:20<02:20,  7.04s/it]Testing:  39%|███▊      | 12/31 [01:27<02:12,  6.98s/it]Testing:  42%|████▏     | 13/31 [01:34<02:05,  6.96s/it]Testing:  45%|████▌     | 14/31 [01:41<02:01,  7.12s/it]Testing:  48%|████▊     | 15/31 [01:48<01:54,  7.15s/it]Testing:  52%|█████▏    | 16/31 [01:56<01:48,  7.24s/it]Testing:  55%|█████▍    | 17/31 [02:03<01:39,  7.08s/it]Testing:  58%|█████▊    | 18/31 [02:10<01:31,  7.03s/it]Testing:  61%|██████▏   | 19/31 [02:17<01:25,  7.11s/it]Testing:  65%|██████▍   | 20/31 [02:24<01:17,  7.08s/it]Testing:  68%|██████▊   | 21/31 [02:31<01:09,  6.99s/it]Testing:  71%|███████   | 22/31 [02:38<01:03,  7.07s/it]Testing:  74%|███████▍  | 23/31 [02:44<00:54,  6.85s/it]Testing:  77%|███████▋  | 24/31 [02:52<00:49,  7.00s/it]Testing:  81%|████████  | 25/31 [02:58<00:41,  6.91s/it]Testing:  84%|████████▍ | 26/31 [03:06<00:35,  7.05s/it]Testing:  87%|████████▋ | 27/31 [03:13<00:28,  7.07s/it]Testing:  90%|█████████ | 28/31 [03:20<00:21,  7.08s/it]Testing:  94%|█████████▎| 29/31 [03:27<00:14,  7.05s/it]Testing:  97%|█████████▋| 30/31 [03:34<00:07,  7.21s/it]Testing: 100%|██████████| 31/31 [03:38<00:00,  6.11s/it]Testing: 100%|██████████| 31/31 [03:38<00:00,  7.06s/it]
+Vali Combined Loss: 1.054218468460336, Vali MSE Loss: 0.004693666209777452, Vali MAE Loss: 0.04732979006567742, Vali Contrastive Loss: 1.0021950121848815
+Test Combined loss: 1.051744974723825, Test MSE Loss: 0.004309351255127782, Test MAE Loss: 0.04525163622036879, Test Contrastive Loss: 1.0021839872483285
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/best_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+Saving Best Model @ iter3: Vali Combined Loss: 1.054218468460336, Vali MSE Loss: 0.004693666209777452, Vali MAE Loss: 0.04732979006567742
+Test Combined loss: 1.051744974723825, Test MSE Loss: 0.004309351255127782, Test MAE Loss: 0.04525163622036879
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/lastest_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+Step in Epoch: 4/10, loss: 1.0713872909545898
+Step in Epoch: 4/10, loss: 1.0556519031524658
+Step in Epoch: 4/10, loss: 1.0793837308883667
+Step in Epoch: 4/10, loss: 1.0355420112609863
+Step in Epoch: 4/10, loss: 1.036368489265442
+Step in Epoch: 4/10, loss: 1.070348858833313
+Step in Epoch: 4/10, loss: 1.0478037595748901
+Step in Epoch: 4/10, loss: 1.0333397388458252
+Step in Epoch: 4/10, loss: 1.0440140962600708
+Step in Epoch: 4/10, loss: 1.0564171075820923
+Step in Epoch: 4/10, loss: 1.0600006580352783
+Step in Epoch: 4/10, loss: 1.0394750833511353
+Step in Epoch: 4/10, loss: 1.0453360080718994
+Step in Epoch: 4/10, loss: 1.0433216094970703
+Step in Epoch: 4/10, loss: 1.0526057481765747
+Step in Epoch: 4/10, loss: 1.0763118267059326
+Step in Epoch: 4/10, loss: 1.0535638332366943
+Step in Epoch: 4/10, loss: 1.049473762512207
+Step in Epoch: 4/10, loss: 1.0770702362060547
+Step in Epoch: 4/10, loss: 1.056999683380127
+Step in Epoch: 4/10, loss: 1.0456695556640625
+Step in Epoch: 4/10, loss: 1.0724830627441406
+Step in Epoch: 4/10, loss: 1.0910484790802002
+Step in Epoch: 4/10, loss: 1.0807338953018188
+Step in Epoch: 4/10, loss: 1.0988858938217163
+Step in Epoch: 4/10, loss: 1.0775200128555298
+Step in Epoch: 4/10, loss: 1.1258131265640259
+Step in Epoch: 4/10, loss: 1.0772321224212646
+Step in Epoch: 4/10, loss: 1.056998372077942
+Step in Epoch: 4/10, loss: 1.0422941446304321
+Step in Epoch: 4/10, loss: 1.1208019256591797
+Step in Epoch: 4/10, loss: 1.1567363739013672
+Step in Epoch: 4/10, loss: 1.1024810075759888
+Step in Epoch: 4/10, loss: 1.0933263301849365
+Step in Epoch: 4/10, loss: 1.0466021299362183
+Step in Epoch: 4/10, loss: 1.0675345659255981
+Step in Epoch: 4/10, loss: 1.1022751331329346
+Step in Epoch: 4/10, loss: 1.0857876539230347
+Step in Epoch: 4/10, loss: 1.0718200206756592
+Step in Epoch: 4/10, loss: 1.045810341835022
+Step in Epoch: 4/10, loss: 1.0469971895217896
+Step in Epoch: 4/10, loss: 1.1598715782165527
+Step in Epoch: 4/10, loss: 1.107495665550232
+Step in Epoch: 4/10, loss: 1.0963363647460938
+Step in Epoch: 4/10, loss: 1.0423015356063843
+Step in Epoch: 4/10, loss: 1.0349165201187134
+Step in Epoch: 4/10, loss: 1.089356780052185
+Step in Epoch: 4/10, loss: 1.2369529008865356
+Step in Epoch: 4/10, loss: 1.0603044033050537
+Step in Epoch: 4/10, loss: 1.1115937232971191
+Step in Epoch: 4/10, loss: 1.0457054376602173
+Step in Epoch: 4/10, loss: 1.068415641784668
+Step in Epoch: 4/10, loss: 1.038263201713562
+Step in Epoch: 4/10, loss: 1.0866127014160156
+Step in Epoch: 4/10, loss: 1.1076358556747437
+Step in Epoch: 4/10, loss: 1.0524303913116455
+Step in Epoch: 4/10, loss: 1.0434987545013428
+Step in Epoch: 4/10, loss: 1.0344583988189697
+Step in Epoch: 4/10, loss: 1.0540547370910645
+Step in Epoch: 4/10, loss: 1.0834704637527466
+Step in Epoch: 4/10, loss: 1.0733786821365356
+Step in Epoch: 4/10, loss: 1.0457218885421753
+Step in Epoch: 4/10, loss: 1.0491234064102173
+Step in Epoch: 4/10, loss: 1.055180311203003
+Step in Epoch: 4/10, loss: 1.0388407707214355
+Step in Epoch: 4/10, loss: 1.05985426902771
+Step in Epoch: 4/10, loss: 1.0437816381454468
+Step in Epoch: 4/10, loss: 1.0604506731033325
+Step in Epoch: 4/10, loss: 1.0425885915756226
+Step in Epoch: 4/10, loss: 1.0317569971084595
+Step in Epoch: 4/10, loss: 1.044769048690796
+Step in Epoch: 4/10, loss: 1.0393378734588623
+Step in Epoch: 4/10, loss: 1.1063542366027832
+Step in Epoch: 4/10, loss: 1.0733058452606201
+Step in Epoch: 4/10, loss: 1.0333186388015747
+Step in Epoch: 4/10, loss: 1.071189045906067
+Step in Epoch: 4/10, loss: 1.0379557609558105
+Step in Epoch: 4/10, loss: 1.0458569526672363
+Step in Epoch: 4/10, loss: 1.0414535999298096
+Step in Epoch: 4/10, loss: 1.0768795013427734
+Step in Epoch: 4/10, loss: 1.0632245540618896
+Step in Epoch: 4/10, loss: 1.059946894645691
+Step in Epoch: 4/10, loss: 1.0475242137908936
+Step in Epoch: 4/10, loss: 1.0853846073150635
+Step in Epoch: 4/10, loss: 1.0692495107650757
+Step in Epoch: 4/10, loss: 1.0619982481002808
+Step in Epoch: 4/10, loss: 1.0345242023468018
+Step in Epoch: 4/10, loss: 1.0348303318023682
+Step in Epoch: 4/10, loss: 1.047318458557129
+Step in Epoch: 4/10, loss: 1.0986567735671997
+Step in Epoch: 4/10, loss: 1.0947480201721191
+Step in Epoch: 4/10, loss: 1.0421099662780762
+Epoch: 4/10, loss: 1.066929949366528
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:09<04:53,  9.79s/it]Testing:   6%|▋         | 2/31 [00:16<03:47,  7.85s/it]Testing:  10%|▉         | 3/31 [00:23<03:27,  7.42s/it]Testing:  13%|█▎        | 4/31 [00:30<03:14,  7.21s/it]Testing:  16%|█▌        | 5/31 [00:37<03:10,  7.32s/it]Testing:  19%|█▉        | 6/31 [00:45<03:06,  7.48s/it]Testing:  23%|██▎       | 7/31 [00:53<03:01,  7.56s/it]Testing:  26%|██▌       | 8/31 [00:59<02:48,  7.32s/it]Testing:  29%|██▉       | 9/31 [01:06<02:35,  7.07s/it]Testing:  32%|███▏      | 10/31 [01:13<02:30,  7.15s/it]Testing:  35%|███▌      | 11/31 [01:20<02:22,  7.10s/it]Testing:  39%|███▊      | 12/31 [01:27<02:15,  7.12s/it]Testing:  42%|████▏     | 13/31 [01:35<02:11,  7.30s/it]Testing:  45%|████▌     | 14/31 [01:42<02:00,  7.07s/it]Testing:  48%|████▊     | 15/31 [01:49<01:52,  7.04s/it]Testing:  52%|█████▏    | 16/31 [01:56<01:45,  7.04s/it]Testing:  55%|█████▍    | 17/31 [02:03<01:40,  7.18s/it]Testing:  58%|█████▊    | 18/31 [02:10<01:32,  7.09s/it]Testing:  61%|██████▏   | 19/31 [02:18<01:27,  7.27s/it]Testing:  65%|██████▍   | 20/31 [02:25<01:21,  7.39s/it]Testing:  68%|██████▊   | 21/31 [02:33<01:13,  7.32s/it]Testing:  71%|███████   | 22/31 [02:40<01:07,  7.47s/it]Testing:  74%|███████▍  | 23/31 [02:48<00:59,  7.46s/it]Testing:  77%|███████▋  | 24/31 [02:55<00:50,  7.25s/it]Testing:  81%|████████  | 25/31 [03:02<00:43,  7.17s/it]Testing:  84%|████████▍ | 26/31 [03:09<00:36,  7.33s/it]Testing:  87%|████████▋ | 27/31 [03:17<00:29,  7.32s/it]Testing:  90%|█████████ | 28/31 [03:24<00:21,  7.25s/it]Testing:  94%|█████████▎| 29/31 [03:30<00:14,  7.05s/it]Testing:  97%|█████████▋| 30/31 [03:38<00:07,  7.16s/it]Testing: 100%|██████████| 31/31 [03:42<00:00,  6.42s/it]Testing: 100%|██████████| 31/31 [03:43<00:00,  7.20s/it]
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:09<04:30,  9.02s/it]Testing:   6%|▋         | 2/31 [00:16<03:47,  7.84s/it]Testing:  10%|▉         | 3/31 [00:23<03:31,  7.55s/it]Testing:  13%|█▎        | 4/31 [00:30<03:18,  7.36s/it]Testing:  16%|█▌        | 5/31 [00:36<03:02,  7.03s/it]Testing:  19%|█▉        | 6/31 [00:44<02:58,  7.14s/it]Testing:  23%|██▎       | 7/31 [00:51<02:55,  7.32s/it]Testing:  26%|██▌       | 8/31 [00:58<02:47,  7.27s/it]Testing:  29%|██▉       | 9/31 [01:05<02:37,  7.16s/it]Testing:  32%|███▏      | 10/31 [01:13<02:31,  7.23s/it]Testing:  35%|███▌      | 11/31 [01:20<02:22,  7.10s/it]Testing:  39%|███▊      | 12/31 [01:26<02:12,  6.99s/it]Testing:  42%|████▏     | 13/31 [01:34<02:07,  7.07s/it]Testing:  45%|████▌     | 14/31 [01:41<02:00,  7.11s/it]Testing:  48%|████▊     | 15/31 [01:48<01:55,  7.20s/it]Testing:  52%|█████▏    | 16/31 [01:55<01:48,  7.23s/it]Testing:  55%|█████▍    | 17/31 [02:02<01:38,  7.06s/it]Testing:  58%|█████▊    | 18/31 [02:09<01:31,  7.02s/it]Testing:  61%|██████▏   | 19/31 [02:16<01:24,  7.08s/it]Testing:  65%|██████▍   | 20/31 [02:23<01:17,  7.06s/it]Testing:  68%|██████▊   | 21/31 [02:30<01:09,  6.99s/it]Testing:  71%|███████   | 22/31 [02:38<01:04,  7.13s/it]Testing:  74%|███████▍  | 23/31 [02:44<00:55,  6.89s/it]Testing:  77%|███████▋  | 24/31 [02:51<00:48,  6.99s/it]Testing:  81%|████████  | 25/31 [02:58<00:41,  6.88s/it]Testing:  84%|████████▍ | 26/31 [03:05<00:35,  7.01s/it]Testing:  87%|████████▋ | 27/31 [03:12<00:28,  7.08s/it]Testing:  90%|█████████ | 28/31 [03:19<00:21,  7.05s/it]Testing:  94%|█████████▎| 29/31 [03:26<00:14,  7.03s/it]Testing:  97%|█████████▋| 30/31 [03:34<00:07,  7.25s/it]Testing: 100%|██████████| 31/31 [03:38<00:00,  6.14s/it]Testing: 100%|██████████| 31/31 [03:38<00:00,  7.05s/it]
+Vali Combined Loss: 1.051229561139641, Vali MSE Loss: 0.0036803463327070535, Vali MAE Loss: 0.04547475397747551, Vali Contrastive Loss: 1.0020744608294578
+Test Combined loss: 1.0527634992520725, Test MSE Loss: 0.0038272289967271732, Test MAE Loss: 0.04686891968319002, Test Contrastive Loss: 1.0020673505721553
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/best_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+Saving Best Model @ iter4: Vali Combined Loss: 1.051229561139641, Vali MSE Loss: 0.0036803463327070535, Vali MAE Loss: 0.04547475397747551
+Test Combined loss: 1.0527634992520725, Test MSE Loss: 0.0038272289967271732, Test MAE Loss: 0.04686891968319002
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/lastest_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+Step in Epoch: 5/10, loss: 1.0440611839294434
+Step in Epoch: 5/10, loss: 1.039074420928955
+Step in Epoch: 5/10, loss: 1.0449614524841309
+Step in Epoch: 5/10, loss: 1.0400333404541016
+Step in Epoch: 5/10, loss: 1.0407395362854004
+Step in Epoch: 5/10, loss: 1.0364192724227905
+Step in Epoch: 5/10, loss: 1.0370179414749146
+Step in Epoch: 5/10, loss: 1.0338084697723389
+Step in Epoch: 5/10, loss: 1.0518890619277954
+Step in Epoch: 5/10, loss: 1.0410395860671997
+Step in Epoch: 5/10, loss: 1.050859808921814
+Step in Epoch: 5/10, loss: 1.0457367897033691
+Step in Epoch: 5/10, loss: 1.0460057258605957
+Step in Epoch: 5/10, loss: 1.0329508781433105
+Step in Epoch: 5/10, loss: 1.0310509204864502
+Step in Epoch: 5/10, loss: 1.077270746231079
+Step in Epoch: 5/10, loss: 1.0487748384475708
+Step in Epoch: 5/10, loss: 1.0482059717178345
+Step in Epoch: 5/10, loss: 1.0484191179275513
+Step in Epoch: 5/10, loss: 1.032480239868164
+Step in Epoch: 5/10, loss: 1.0398715734481812
+Step in Epoch: 5/10, loss: 1.0312575101852417
+Step in Epoch: 5/10, loss: 1.0626548528671265
+Step in Epoch: 5/10, loss: 1.0576335191726685
+Step in Epoch: 5/10, loss: 1.0507166385650635
+Step in Epoch: 5/10, loss: 1.0487394332885742
+Step in Epoch: 5/10, loss: 1.0719431638717651
+Step in Epoch: 5/10, loss: 1.0647355318069458
+Step in Epoch: 5/10, loss: 1.0273501873016357
+Step in Epoch: 5/10, loss: 1.0312442779541016
+Step in Epoch: 5/10, loss: 1.081042766571045
+Step in Epoch: 5/10, loss: 1.077219843864441
+Step in Epoch: 5/10, loss: 1.0636121034622192
+Step in Epoch: 5/10, loss: 1.0411405563354492
+Step in Epoch: 5/10, loss: 1.0315247774124146
+Step in Epoch: 5/10, loss: 1.053919792175293
+Step in Epoch: 5/10, loss: 1.0638649463653564
+Step in Epoch: 5/10, loss: 1.0548015832901
+Step in Epoch: 5/10, loss: 1.0395410060882568
+Step in Epoch: 5/10, loss: 1.043059229850769
+Step in Epoch: 5/10, loss: 1.0315654277801514
+Step in Epoch: 5/10, loss: 1.0882118940353394
+Step in Epoch: 5/10, loss: 1.0482159852981567
+Step in Epoch: 5/10, loss: 1.0475971698760986
+Step in Epoch: 5/10, loss: 1.0495442152023315
+Step in Epoch: 5/10, loss: 1.0254108905792236
+Step in Epoch: 5/10, loss: 1.057663083076477
+Step in Epoch: 5/10, loss: 1.1540846824645996
+Step in Epoch: 5/10, loss: 1.0513925552368164
+Step in Epoch: 5/10, loss: 1.0682971477508545
+Step in Epoch: 5/10, loss: 1.0482409000396729
+Step in Epoch: 5/10, loss: 1.0462238788604736
+Step in Epoch: 5/10, loss: 1.04493248462677
+Step in Epoch: 5/10, loss: 1.0271798372268677
+Step in Epoch: 5/10, loss: 1.04774808883667
+Step in Epoch: 5/10, loss: 1.0349290370941162
+Step in Epoch: 5/10, loss: 1.0302656888961792
+Step in Epoch: 5/10, loss: 1.02310311794281
+Step in Epoch: 5/10, loss: 1.0379146337509155
+Step in Epoch: 5/10, loss: 1.0579888820648193
+Step in Epoch: 5/10, loss: 1.0523838996887207
+Step in Epoch: 5/10, loss: 1.022618055343628
+Step in Epoch: 5/10, loss: 1.0375492572784424
+Step in Epoch: 5/10, loss: 1.0435880422592163
+Step in Epoch: 5/10, loss: 1.0362350940704346
+Step in Epoch: 5/10, loss: 1.0551010370254517
+Step in Epoch: 5/10, loss: 1.0254430770874023
+Step in Epoch: 5/10, loss: 1.0387400388717651
+Step in Epoch: 5/10, loss: 1.0440975427627563
+Step in Epoch: 5/10, loss: 1.0417587757110596
+Step in Epoch: 5/10, loss: 1.0432885885238647
+Step in Epoch: 5/10, loss: 1.0396196842193604
+Step in Epoch: 5/10, loss: 1.0917389392852783
+Step in Epoch: 5/10, loss: 1.0661636590957642
+Step in Epoch: 5/10, loss: 1.0445797443389893
+Step in Epoch: 5/10, loss: 1.0511400699615479
+Step in Epoch: 5/10, loss: 1.0432746410369873
+Step in Epoch: 5/10, loss: 1.0381523370742798
+Step in Epoch: 5/10, loss: 1.0416513681411743
+Step in Epoch: 5/10, loss: 1.0730440616607666
+Step in Epoch: 5/10, loss: 1.044350504875183
+Step in Epoch: 5/10, loss: 1.0419018268585205
+Step in Epoch: 5/10, loss: 1.0440893173217773
+Step in Epoch: 5/10, loss: 1.0754464864730835
+Step in Epoch: 5/10, loss: 1.04640793800354
+Step in Epoch: 5/10, loss: 1.0463106632232666
+Step in Epoch: 5/10, loss: 1.0251871347427368
+Step in Epoch: 5/10, loss: 1.073992371559143
+Step in Epoch: 5/10, loss: 1.0612374544143677
+Step in Epoch: 5/10, loss: 1.0721745491027832
+Step in Epoch: 5/10, loss: 1.0698024034500122
+Step in Epoch: 5/10, loss: 1.053641676902771
+Epoch: 5/10, loss: 1.0490423091079877
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:09<04:58,  9.95s/it]Testing:   6%|▋         | 2/31 [00:16<03:46,  7.82s/it]Testing:  10%|▉         | 3/31 [00:23<03:26,  7.38s/it]Testing:  13%|█▎        | 4/31 [00:30<03:13,  7.18s/it]Testing:  16%|█▌        | 5/31 [00:37<03:10,  7.32s/it]Testing:  19%|█▉        | 6/31 [00:45<03:06,  7.47s/it]Testing:  23%|██▎       | 7/31 [00:53<03:01,  7.57s/it]Testing:  26%|██▌       | 8/31 [01:00<02:49,  7.36s/it]Testing:  29%|██▉       | 9/31 [01:06<02:36,  7.12s/it]Testing:  32%|███▏      | 10/31 [01:14<02:31,  7.23s/it]Testing:  35%|███▌      | 11/31 [01:20<02:22,  7.13s/it]Testing:  39%|███▊      | 12/31 [01:28<02:15,  7.14s/it]Testing:  42%|████▏     | 13/31 [01:35<02:11,  7.32s/it]Testing:  45%|████▌     | 14/31 [01:42<02:01,  7.13s/it]Testing:  48%|████▊     | 15/31 [01:49<01:52,  7.02s/it]Testing:  52%|█████▏    | 16/31 [01:56<01:46,  7.07s/it]Testing:  55%|█████▍    | 17/31 [02:04<01:42,  7.34s/it]Testing:  58%|█████▊    | 18/31 [02:11<01:34,  7.27s/it]Testing:  61%|██████▏   | 19/31 [02:19<01:29,  7.44s/it]Testing:  65%|██████▍   | 20/31 [02:26<01:22,  7.47s/it]Testing:  68%|██████▊   | 21/31 [02:34<01:13,  7.36s/it]Testing:  71%|███████   | 22/31 [02:41<01:06,  7.44s/it]Testing:  74%|███████▍  | 23/31 [02:49<00:59,  7.49s/it]Testing:  77%|███████▋  | 24/31 [02:56<00:51,  7.38s/it]Testing:  81%|████████  | 25/31 [03:03<00:43,  7.26s/it]Testing:  84%|████████▍ | 26/31 [03:11<00:37,  7.42s/it]Testing:  87%|████████▋ | 27/31 [03:18<00:29,  7.28s/it]Testing:  90%|█████████ | 28/31 [03:25<00:21,  7.25s/it]Testing:  94%|█████████▎| 29/31 [03:32<00:14,  7.11s/it]Testing:  97%|█████████▋| 30/31 [03:39<00:07,  7.22s/it]Testing: 100%|██████████| 31/31 [03:44<00:00,  6.54s/it]Testing: 100%|██████████| 31/31 [03:44<00:00,  7.25s/it]
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:09<04:43,  9.46s/it]Testing:   6%|▋         | 2/31 [00:16<03:57,  8.21s/it]Testing:  10%|▉         | 3/31 [00:23<03:35,  7.69s/it]Testing:  13%|█▎        | 4/31 [00:30<03:20,  7.43s/it]Testing:  16%|█▌        | 5/31 [00:37<03:03,  7.06s/it]Testing:  19%|█▉        | 6/31 [00:44<02:58,  7.16s/it]Testing:  23%|██▎       | 7/31 [00:52<02:55,  7.33s/it]Testing:  26%|██▌       | 8/31 [00:59<02:46,  7.26s/it]Testing:  29%|██▉       | 9/31 [01:06<02:38,  7.19s/it]Testing:  32%|███▏      | 10/31 [01:13<02:32,  7.24s/it]Testing:  35%|███▌      | 11/31 [01:20<02:21,  7.09s/it]Testing:  39%|███▊      | 12/31 [01:27<02:11,  6.94s/it]Testing:  42%|████▏     | 13/31 [01:34<02:05,  6.99s/it]Testing:  45%|████▌     | 14/31 [01:41<02:00,  7.11s/it]Testing:  48%|████▊     | 15/31 [01:48<01:54,  7.17s/it]Testing:  52%|█████▏    | 16/31 [01:56<01:48,  7.24s/it]Testing:  55%|█████▍    | 17/31 [02:02<01:38,  7.04s/it]Testing:  58%|█████▊    | 18/31 [02:10<01:31,  7.05s/it]Testing:  61%|██████▏   | 19/31 [02:17<01:24,  7.06s/it]Testing:  65%|██████▍   | 20/31 [02:24<01:17,  7.07s/it]Testing:  68%|██████▊   | 21/31 [02:30<01:09,  6.96s/it]Testing:  71%|███████   | 22/31 [02:38<01:03,  7.01s/it]Testing:  74%|███████▍  | 23/31 [02:44<00:54,  6.78s/it]Testing:  77%|███████▋  | 24/31 [02:51<00:48,  6.92s/it]Testing:  81%|████████  | 25/31 [02:58<00:41,  6.86s/it]Testing:  84%|████████▍ | 26/31 [03:05<00:34,  6.98s/it]Testing:  87%|████████▋ | 27/31 [03:12<00:28,  7.03s/it]Testing:  90%|█████████ | 28/31 [03:19<00:21,  7.05s/it]Testing:  94%|█████████▎| 29/31 [03:26<00:14,  7.06s/it]Testing:  97%|█████████▋| 30/31 [03:34<00:07,  7.28s/it]Testing: 100%|██████████| 31/31 [03:38<00:00,  6.17s/it]Testing: 100%|██████████| 31/31 [03:38<00:00,  7.05s/it]
+Vali Combined Loss: 1.056819467287061, Vali MSE Loss: 0.003626898245285256, Vali MAE Loss: 0.051219205380778926, Vali Contrastive Loss: 1.0019733636609969
+Test Combined loss: 1.060734685238936, Test MSE Loss: 0.004031800191270108, Test MAE Loss: 0.05473585101539812, Test Contrastive Loss: 1.001967034032268
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/best_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+Saving Best Model @ iter5: Vali Combined Loss: 1.056819467287061, Vali MSE Loss: 0.003626898245285256, Vali MAE Loss: 0.051219205380778926
+Test Combined loss: 1.060734685238936, Test MSE Loss: 0.004031800191270108, Test MAE Loss: 0.05473585101539812
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/lastest_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+Step in Epoch: 6/10, loss: 1.045544981956482
+Step in Epoch: 6/10, loss: 1.0487691164016724
+Step in Epoch: 6/10, loss: 1.0428730249404907
+Step in Epoch: 6/10, loss: 1.0414355993270874
+Step in Epoch: 6/10, loss: 1.0462524890899658
+Step in Epoch: 6/10, loss: 1.0387792587280273
+Step in Epoch: 6/10, loss: 1.0440677404403687
+Step in Epoch: 6/10, loss: 1.0409632921218872
+Step in Epoch: 6/10, loss: 1.0386371612548828
+Step in Epoch: 6/10, loss: 1.0228368043899536
+Step in Epoch: 6/10, loss: 1.0431835651397705
+Step in Epoch: 6/10, loss: 1.0468039512634277
+Step in Epoch: 6/10, loss: 1.0590366125106812
+Step in Epoch: 6/10, loss: 1.0414239168167114
+Step in Epoch: 6/10, loss: 1.0184231996536255
+Step in Epoch: 6/10, loss: 1.0669617652893066
+Step in Epoch: 6/10, loss: 1.0446839332580566
+Step in Epoch: 6/10, loss: 1.0416568517684937
+Step in Epoch: 6/10, loss: 1.0491478443145752
+Step in Epoch: 6/10, loss: 1.0352485179901123
+Step in Epoch: 6/10, loss: 1.0258232355117798
+Step in Epoch: 6/10, loss: 1.0262963771820068
+Step in Epoch: 6/10, loss: 1.050841212272644
+Step in Epoch: 6/10, loss: 1.0493985414505005
+Step in Epoch: 6/10, loss: 1.0363818407058716
+Step in Epoch: 6/10, loss: 1.0357046127319336
+Step in Epoch: 6/10, loss: 1.0463299751281738
+Step in Epoch: 6/10, loss: 1.0584287643432617
+Step in Epoch: 6/10, loss: 1.0278527736663818
+Step in Epoch: 6/10, loss: 1.022945523262024
+Step in Epoch: 6/10, loss: 1.0557416677474976
+Step in Epoch: 6/10, loss: 1.031916618347168
+Step in Epoch: 6/10, loss: 1.0327427387237549
+Step in Epoch: 6/10, loss: 1.040012001991272
+Step in Epoch: 6/10, loss: 1.0339436531066895
+Step in Epoch: 6/10, loss: 1.0352704524993896
+Step in Epoch: 6/10, loss: 1.054148554801941
+Step in Epoch: 6/10, loss: 1.0489035844802856
+Step in Epoch: 6/10, loss: 1.0340170860290527
+Step in Epoch: 6/10, loss: 1.0360292196273804
+Step in Epoch: 6/10, loss: 1.0370861291885376
+Step in Epoch: 6/10, loss: 1.0775516033172607
+Step in Epoch: 6/10, loss: 1.0361759662628174
+Step in Epoch: 6/10, loss: 1.0348968505859375
+Step in Epoch: 6/10, loss: 1.0325030088424683
+Step in Epoch: 6/10, loss: 1.0197969675064087
+Step in Epoch: 6/10, loss: 1.0440958738327026
+Step in Epoch: 6/10, loss: 1.1124684810638428
+Step in Epoch: 6/10, loss: 1.0326828956604004
+Step in Epoch: 6/10, loss: 1.042283058166504
+Step in Epoch: 6/10, loss: 1.0262662172317505
+Step in Epoch: 6/10, loss: 1.0417766571044922
+Step in Epoch: 6/10, loss: 1.0357487201690674
+Step in Epoch: 6/10, loss: 1.029123067855835
+Step in Epoch: 6/10, loss: 1.042411208152771
+Step in Epoch: 6/10, loss: 1.0243102312088013
+Step in Epoch: 6/10, loss: 1.0247730016708374
+Step in Epoch: 6/10, loss: 1.0273501873016357
+Step in Epoch: 6/10, loss: 1.0295546054840088
+Step in Epoch: 6/10, loss: 1.0614588260650635
+Step in Epoch: 6/10, loss: 1.0539122819900513
+Step in Epoch: 6/10, loss: 1.0254274606704712
+Step in Epoch: 6/10, loss: 1.0384316444396973
+Step in Epoch: 6/10, loss: 1.042728066444397
+Step in Epoch: 6/10, loss: 1.040130853652954
+Step in Epoch: 6/10, loss: 1.0432270765304565
+Step in Epoch: 6/10, loss: 1.0352442264556885
+Step in Epoch: 6/10, loss: 1.0416538715362549
+Step in Epoch: 6/10, loss: 1.0423905849456787
+Step in Epoch: 6/10, loss: 1.0299139022827148
+Step in Epoch: 6/10, loss: 1.0451077222824097
+Step in Epoch: 6/10, loss: 1.0416326522827148
+Step in Epoch: 6/10, loss: 1.077062964439392
+Step in Epoch: 6/10, loss: 1.0474817752838135
+Step in Epoch: 6/10, loss: 1.0358641147613525
+Step in Epoch: 6/10, loss: 1.0507936477661133
+Step in Epoch: 6/10, loss: 1.0291191339492798
+Step in Epoch: 6/10, loss: 1.0334182977676392
+Step in Epoch: 6/10, loss: 1.046984076499939
+Step in Epoch: 6/10, loss: 1.0723133087158203
+Step in Epoch: 6/10, loss: 1.0446549654006958
+Step in Epoch: 6/10, loss: 1.0415241718292236
+Step in Epoch: 6/10, loss: 1.0378341674804688
+Step in Epoch: 6/10, loss: 1.0713244676589966
+Step in Epoch: 6/10, loss: 1.04371178150177
+Step in Epoch: 6/10, loss: 1.046248197555542
+Step in Epoch: 6/10, loss: 1.0252598524093628
+Step in Epoch: 6/10, loss: 1.0683714151382446
+Step in Epoch: 6/10, loss: 1.0604264736175537
+Step in Epoch: 6/10, loss: 1.077122688293457
+Step in Epoch: 6/10, loss: 1.056797742843628
+Step in Epoch: 6/10, loss: 1.0424257516860962
+Epoch: 6/10, loss: 1.0428294669026914
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:09<04:55,  9.85s/it]Testing:   6%|▋         | 2/31 [00:16<03:49,  7.91s/it]Testing:  10%|▉         | 3/31 [00:23<03:30,  7.51s/it]Testing:  13%|█▎        | 4/31 [00:29<03:12,  7.11s/it]Testing:  16%|█▌        | 5/31 [00:37<03:10,  7.35s/it]Testing:  19%|█▉        | 6/31 [00:45<03:05,  7.40s/it]Testing:  23%|██▎       | 7/31 [00:52<02:59,  7.49s/it]Testing:  26%|██▌       | 8/31 [00:59<02:47,  7.28s/it]Testing:  29%|██▉       | 9/31 [01:06<02:35,  7.06s/it]Testing:  32%|███▏      | 10/31 [01:13<02:29,  7.12s/it]Testing:  35%|███▌      | 11/31 [01:20<02:21,  7.08s/it]Testing:  39%|███▊      | 12/31 [01:27<02:14,  7.08s/it]Testing:  42%|████▏     | 13/31 [01:35<02:10,  7.25s/it]Testing:  45%|████▌     | 14/31 [01:41<01:59,  7.01s/it]Testing:  48%|████▊     | 15/31 [01:48<01:51,  6.98s/it]Testing:  52%|█████▏    | 16/31 [01:55<01:46,  7.09s/it]Testing:  55%|█████▍    | 17/31 [02:03<01:41,  7.27s/it]Testing:  58%|█████▊    | 18/31 [02:10<01:33,  7.17s/it]Testing:  61%|██████▏   | 19/31 [02:18<01:28,  7.39s/it]Testing:  65%|██████▍   | 20/31 [02:26<01:22,  7.48s/it]Testing:  68%|██████▊   | 21/31 [02:33<01:14,  7.41s/it]Testing:  71%|███████   | 22/31 [02:41<01:07,  7.52s/it]Testing:  74%|███████▍  | 23/31 [02:48<00:59,  7.48s/it]Testing:  77%|███████▋  | 24/31 [02:55<00:51,  7.35s/it]Testing:  81%|████████  | 25/31 [03:02<00:43,  7.22s/it]Testing:  84%|████████▍ | 26/31 [03:10<00:36,  7.40s/it]Testing:  87%|████████▋ | 27/31 [03:17<00:28,  7.24s/it]Testing:  90%|█████████ | 28/31 [03:24<00:21,  7.23s/it]Testing:  94%|█████████▎| 29/31 [03:31<00:14,  7.09s/it]Testing:  97%|█████████▋| 30/31 [03:38<00:07,  7.29s/it]Testing: 100%|██████████| 31/31 [03:43<00:00,  6.52s/it]Testing: 100%|██████████| 31/31 [03:43<00:00,  7.22s/it]
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:09<04:44,  9.48s/it]Testing:   6%|▋         | 2/31 [00:16<03:55,  8.14s/it]Testing:  10%|▉         | 3/31 [00:23<03:33,  7.63s/it]Testing:  13%|█▎        | 4/31 [00:30<03:20,  7.44s/it]Testing:  16%|█▌        | 5/31 [00:37<03:04,  7.10s/it]Testing:  19%|█▉        | 6/31 [00:44<02:57,  7.10s/it]Testing:  23%|██▎       | 7/31 [00:51<02:53,  7.23s/it]Testing:  26%|██▌       | 8/31 [00:58<02:44,  7.16s/it]Testing:  29%|██▉       | 9/31 [01:05<02:36,  7.10s/it]Testing:  32%|███▏      | 10/31 [01:13<02:32,  7.25s/it]Testing:  35%|███▌      | 11/31 [01:20<02:23,  7.15s/it]Testing:  39%|███▊      | 12/31 [01:27<02:13,  7.03s/it]Testing:  42%|████▏     | 13/31 [01:34<02:07,  7.07s/it]Testing:  45%|████▌     | 14/31 [01:41<02:00,  7.11s/it]Testing:  48%|████▊     | 15/31 [01:48<01:54,  7.16s/it]Testing:  52%|█████▏    | 16/31 [01:56<01:48,  7.22s/it]Testing:  55%|█████▍    | 17/31 [02:02<01:38,  7.03s/it]Testing:  58%|█████▊    | 18/31 [02:09<01:31,  7.04s/it]Testing:  61%|██████▏   | 19/31 [02:17<01:25,  7.13s/it]Testing:  65%|██████▍   | 20/31 [02:24<01:18,  7.11s/it]Testing:  68%|██████▊   | 21/31 [02:31<01:10,  7.02s/it]Testing:  71%|███████   | 22/31 [02:38<01:03,  7.09s/it]Testing:  74%|███████▍  | 23/31 [02:44<00:54,  6.84s/it]Testing:  77%|███████▋  | 24/31 [02:51<00:48,  6.88s/it]Testing:  81%|████████  | 25/31 [02:58<00:40,  6.79s/it]Testing:  84%|████████▍ | 26/31 [03:05<00:35,  7.04s/it]Testing:  87%|████████▋ | 27/31 [03:12<00:28,  7.10s/it]Testing:  90%|█████████ | 28/31 [03:19<00:21,  7.05s/it]Testing:  94%|█████████▎| 29/31 [03:26<00:14,  7.04s/it]Testing:  97%|█████████▋| 30/31 [03:34<00:07,  7.26s/it]Testing: 100%|██████████| 31/31 [03:38<00:00,  6.13s/it]Testing: 100%|██████████| 31/31 [03:38<00:00,  7.05s/it]
+Vali Combined Loss: 1.0518696719909075, Vali MSE Loss: 0.0030930933028954443, Vali MAE Loss: 0.0469110225248396, Vali Contrastive Loss: 1.0018655561631726
+Test Combined loss: 1.0554018756519408, Test MSE Loss: 0.0034160095143020365, Test MAE Loss: 0.05012758174112887, Test Contrastive Loss: 1.00185828439651
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/best_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+Saving Best Model @ iter6: Vali Combined Loss: 1.0518696719909075, Vali MSE Loss: 0.0030930933028954443, Vali MAE Loss: 0.0469110225248396
+Test Combined loss: 1.0554018756519408, Test MSE Loss: 0.0034160095143020365, Test MAE Loss: 0.05012758174112887
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/lastest_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+Step in Epoch: 7/10, loss: 1.0444388389587402
+Step in Epoch: 7/10, loss: 1.0463390350341797
+Step in Epoch: 7/10, loss: 1.0408978462219238
+Step in Epoch: 7/10, loss: 1.0306564569473267
+Step in Epoch: 7/10, loss: 1.0327540636062622
+Step in Epoch: 7/10, loss: 1.0346559286117554
+Step in Epoch: 7/10, loss: 1.0492602586746216
+Step in Epoch: 7/10, loss: 1.043190836906433
+Step in Epoch: 7/10, loss: 1.037104845046997
+Step in Epoch: 7/10, loss: 1.0169461965560913
+Step in Epoch: 7/10, loss: 1.0378594398498535
+Step in Epoch: 7/10, loss: 1.0361590385437012
+Step in Epoch: 7/10, loss: 1.0494613647460938
+Step in Epoch: 7/10, loss: 1.0404154062271118
+Step in Epoch: 7/10, loss: 1.018630027770996
+Step in Epoch: 7/10, loss: 1.0419915914535522
+Step in Epoch: 7/10, loss: 1.0268086194992065
+Step in Epoch: 7/10, loss: 1.0372048616409302
+Step in Epoch: 7/10, loss: 1.0270054340362549
+Step in Epoch: 7/10, loss: 1.0248090028762817
+Step in Epoch: 7/10, loss: 1.0271438360214233
+Step in Epoch: 7/10, loss: 1.0197076797485352
+Step in Epoch: 7/10, loss: 1.0368294715881348
+Step in Epoch: 7/10, loss: 1.0443941354751587
+Step in Epoch: 7/10, loss: 1.0249134302139282
+Step in Epoch: 7/10, loss: 1.024596929550171
+Step in Epoch: 7/10, loss: 1.0328686237335205
+Step in Epoch: 7/10, loss: 1.052476167678833
+Step in Epoch: 7/10, loss: 1.0213276147842407
+Step in Epoch: 7/10, loss: 1.0250473022460938
+Step in Epoch: 7/10, loss: 1.040474534034729
+Step in Epoch: 7/10, loss: 1.0238951444625854
+Step in Epoch: 7/10, loss: 1.0427522659301758
+Step in Epoch: 7/10, loss: 1.0343904495239258
+Step in Epoch: 7/10, loss: 1.0266064405441284
+Step in Epoch: 7/10, loss: 1.0260652303695679
+Step in Epoch: 7/10, loss: 1.0458729267120361
+Step in Epoch: 7/10, loss: 1.0598034858703613
+Step in Epoch: 7/10, loss: 1.0439878702163696
+Step in Epoch: 7/10, loss: 1.04194176197052
+Step in Epoch: 7/10, loss: 1.0375163555145264
+Step in Epoch: 7/10, loss: 1.0297653675079346
+Step in Epoch: 7/10, loss: 1.0350120067596436
+Step in Epoch: 7/10, loss: 1.0246610641479492
+Step in Epoch: 7/10, loss: 1.038213849067688
+Step in Epoch: 7/10, loss: 1.0202867984771729
+Step in Epoch: 7/10, loss: 1.04305899143219
+Step in Epoch: 7/10, loss: 1.0537625551223755
+Step in Epoch: 7/10, loss: 1.0525480508804321
+Step in Epoch: 7/10, loss: 1.0490049123764038
+Step in Epoch: 7/10, loss: 1.0309510231018066
+Step in Epoch: 7/10, loss: 1.0403680801391602
+Step in Epoch: 7/10, loss: 1.0359137058258057
+Step in Epoch: 7/10, loss: 1.0417975187301636
+Step in Epoch: 7/10, loss: 1.044920563697815
+Step in Epoch: 7/10, loss: 1.027413010597229
+Step in Epoch: 7/10, loss: 1.0268657207489014
+Step in Epoch: 7/10, loss: 1.044682264328003
+Step in Epoch: 7/10, loss: 1.0591797828674316
+Step in Epoch: 7/10, loss: 1.0384384393692017
+Step in Epoch: 7/10, loss: 1.0471343994140625
+Step in Epoch: 7/10, loss: 1.0402252674102783
+Step in Epoch: 7/10, loss: 1.0221933126449585
+Step in Epoch: 7/10, loss: 1.039939284324646
+Step in Epoch: 7/10, loss: 1.0399267673492432
+Step in Epoch: 7/10, loss: 1.0516084432601929
+Step in Epoch: 7/10, loss: 1.0460045337677002
+Step in Epoch: 7/10, loss: 1.0357227325439453
+Step in Epoch: 7/10, loss: 1.056087851524353
+Step in Epoch: 7/10, loss: 1.0436557531356812
+Step in Epoch: 7/10, loss: 1.035921335220337
+Step in Epoch: 7/10, loss: 1.0227757692337036
+Step in Epoch: 7/10, loss: 1.0460190773010254
+Step in Epoch: 7/10, loss: 1.051332950592041
+Step in Epoch: 7/10, loss: 1.0345557928085327
+Step in Epoch: 7/10, loss: 1.039429783821106
+Step in Epoch: 7/10, loss: 1.0237690210342407
+Step in Epoch: 7/10, loss: 1.0522375106811523
+Step in Epoch: 7/10, loss: 1.019452691078186
+Step in Epoch: 7/10, loss: 1.0547025203704834
+Step in Epoch: 7/10, loss: 1.0247169733047485
+Step in Epoch: 7/10, loss: 1.0223429203033447
+Step in Epoch: 7/10, loss: 1.0259658098220825
+Step in Epoch: 7/10, loss: 1.0207853317260742
+Step in Epoch: 7/10, loss: 1.0188878774642944
+Step in Epoch: 7/10, loss: 1.044448971748352
+Step in Epoch: 7/10, loss: 1.052100419998169
+Step in Epoch: 7/10, loss: 1.0223534107208252
+Step in Epoch: 7/10, loss: 1.0239888429641724
+Step in Epoch: 7/10, loss: 1.0442322492599487
+Step in Epoch: 7/10, loss: 1.0501099824905396
+Step in Epoch: 7/10, loss: 1.0326653718948364
+Epoch: 7/10, loss: 1.0366449718889983
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:10<05:09, 10.32s/it]Testing:   6%|▋         | 2/31 [00:16<03:53,  8.05s/it]Testing:  10%|▉         | 3/31 [00:23<03:30,  7.52s/it]Testing:  13%|█▎        | 4/31 [00:30<03:15,  7.23s/it]Testing:  16%|█▌        | 5/31 [00:38<03:13,  7.43s/it]Testing:  19%|█▉        | 6/31 [00:45<03:08,  7.54s/it]Testing:  23%|██▎       | 7/31 [00:53<03:00,  7.52s/it]Testing:  26%|██▌       | 8/31 [01:00<02:48,  7.34s/it]Testing:  29%|██▉       | 9/31 [01:06<02:35,  7.06s/it]Testing:  32%|███▏      | 10/31 [01:14<02:30,  7.18s/it]Testing:  35%|███▌      | 11/31 [01:21<02:22,  7.10s/it]Testing:  39%|███▊      | 12/31 [01:28<02:14,  7.09s/it]Testing:  42%|████▏     | 13/31 [01:35<02:10,  7.27s/it]Testing:  45%|████▌     | 14/31 [01:42<01:59,  7.03s/it]Testing:  48%|████▊     | 15/31 [01:49<01:52,  7.02s/it]Testing:  52%|█████▏    | 16/31 [01:56<01:45,  7.05s/it]Testing:  55%|█████▍    | 17/31 [02:04<01:41,  7.25s/it]Testing:  58%|█████▊    | 18/31 [02:11<01:33,  7.19s/it]Testing:  61%|██████▏   | 19/31 [02:19<01:28,  7.37s/it]Testing:  65%|██████▍   | 20/31 [02:26<01:21,  7.41s/it]Testing:  68%|██████▊   | 21/31 [02:33<01:13,  7.37s/it]Testing:  71%|███████   | 22/31 [02:41<01:07,  7.50s/it]Testing:  74%|███████▍  | 23/31 [02:49<00:59,  7.49s/it]Testing:  77%|███████▋  | 24/31 [02:56<00:51,  7.37s/it]Testing:  81%|████████  | 25/31 [03:03<00:43,  7.27s/it]Testing:  84%|████████▍ | 26/31 [03:10<00:36,  7.37s/it]Testing:  87%|████████▋ | 27/31 [03:18<00:29,  7.33s/it]Testing:  90%|█████████ | 28/31 [03:25<00:21,  7.33s/it]Testing:  94%|█████████▎| 29/31 [03:32<00:14,  7.13s/it]Testing:  97%|█████████▋| 30/31 [03:39<00:07,  7.23s/it]Testing: 100%|██████████| 31/31 [03:44<00:00,  6.51s/it]Testing: 100%|██████████| 31/31 [03:44<00:00,  7.25s/it]
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:09<04:40,  9.35s/it]Testing:   6%|▋         | 2/31 [00:16<03:54,  8.07s/it]Testing:  10%|▉         | 3/31 [00:23<03:32,  7.57s/it]Testing:  13%|█▎        | 4/31 [00:30<03:18,  7.35s/it]Testing:  16%|█▌        | 5/31 [00:36<03:02,  7.03s/it]Testing:  19%|█▉        | 6/31 [00:44<02:57,  7.08s/it]Testing:  23%|██▎       | 7/31 [00:51<02:53,  7.24s/it]Testing:  26%|██▌       | 8/31 [00:58<02:44,  7.15s/it]Testing:  29%|██▉       | 9/31 [01:05<02:35,  7.06s/it]Testing:  32%|███▏      | 10/31 [01:13<02:31,  7.20s/it]Testing:  35%|███▌      | 11/31 [01:19<02:22,  7.10s/it]Testing:  39%|███▊      | 12/31 [01:26<02:12,  6.96s/it]Testing:  42%|████▏     | 13/31 [01:33<02:05,  6.96s/it]Testing:  45%|████▌     | 14/31 [01:40<02:00,  7.11s/it]Testing:  48%|████▊     | 15/31 [01:48<01:54,  7.16s/it]Testing:  52%|█████▏    | 16/31 [01:55<01:48,  7.21s/it]Testing:  55%|█████▍    | 17/31 [02:02<01:38,  7.04s/it]Testing:  58%|█████▊    | 18/31 [02:09<01:31,  7.00s/it]Testing:  61%|██████▏   | 19/31 [02:16<01:25,  7.08s/it]Testing:  65%|██████▍   | 20/31 [02:23<01:17,  7.05s/it]Testing:  68%|██████▊   | 21/31 [02:30<01:09,  6.94s/it]Testing:  71%|███████   | 22/31 [02:37<01:02,  6.94s/it]Testing:  74%|███████▍  | 23/31 [02:43<00:53,  6.74s/it]Testing:  77%|███████▋  | 24/31 [02:50<00:47,  6.86s/it]Testing:  81%|████████  | 25/31 [02:57<00:40,  6.82s/it]Testing:  84%|████████▍ | 26/31 [03:04<00:34,  6.99s/it]Testing:  87%|████████▋ | 27/31 [03:11<00:28,  7.06s/it]Testing:  90%|█████████ | 28/31 [03:18<00:21,  7.04s/it]Testing:  94%|█████████▎| 29/31 [03:25<00:13,  7.00s/it]Testing:  97%|█████████▋| 30/31 [03:33<00:07,  7.22s/it]Testing: 100%|██████████| 31/31 [03:36<00:00,  6.10s/it]Testing: 100%|██████████| 31/31 [03:37<00:00,  7.01s/it]
+Vali Combined Loss: 1.035041637380047, Vali MSE Loss: 0.0017315687332734528, Vali MAE Loss: 0.03153567682641961, Vali Contrastive Loss: 1.0017743918203539
+Test Combined loss: 1.0362564898799458, Test MSE Loss: 0.0018607501970467483, Test MAE Loss: 0.032628927266084205, Test Contrastive Loss: 1.001766812416815
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/best_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+Saving Best Model @ iter7: Vali Combined Loss: 1.035041637380047, Vali MSE Loss: 0.0017315687332734528, Vali MAE Loss: 0.03153567682641961
+Test Combined loss: 1.0362564898799458, Test MSE Loss: 0.0018607501970467483, Test MAE Loss: 0.032628927266084205
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/lastest_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+Step in Epoch: 8/10, loss: 1.0285307168960571
+Step in Epoch: 8/10, loss: 1.0148354768753052
+Step in Epoch: 8/10, loss: 1.0227965116500854
+Step in Epoch: 8/10, loss: 1.0265065431594849
+Step in Epoch: 8/10, loss: 1.0340300798416138
+Step in Epoch: 8/10, loss: 1.0302168130874634
+Step in Epoch: 8/10, loss: 1.0407150983810425
+Step in Epoch: 8/10, loss: 1.0365450382232666
+Step in Epoch: 8/10, loss: 1.033218502998352
+Step in Epoch: 8/10, loss: 1.0228264331817627
+Step in Epoch: 8/10, loss: 1.0360921621322632
+Step in Epoch: 8/10, loss: 1.037771463394165
+Step in Epoch: 8/10, loss: 1.0505905151367188
+Step in Epoch: 8/10, loss: 1.0396648645401
+Step in Epoch: 8/10, loss: 1.0186587572097778
+Step in Epoch: 8/10, loss: 1.0417819023132324
+Step in Epoch: 8/10, loss: 1.0273901224136353
+Step in Epoch: 8/10, loss: 1.0369648933410645
+Step in Epoch: 8/10, loss: 1.0261305570602417
+Step in Epoch: 8/10, loss: 1.0223042964935303
+Step in Epoch: 8/10, loss: 1.0306721925735474
+Step in Epoch: 8/10, loss: 1.0199036598205566
+Step in Epoch: 8/10, loss: 1.0372668504714966
+Step in Epoch: 8/10, loss: 1.0405786037445068
+Step in Epoch: 8/10, loss: 1.0236860513687134
+Step in Epoch: 8/10, loss: 1.0290863513946533
+Step in Epoch: 8/10, loss: 1.0312250852584839
+Step in Epoch: 8/10, loss: 1.0515813827514648
+Step in Epoch: 8/10, loss: 1.0291706323623657
+Step in Epoch: 8/10, loss: 1.0234063863754272
+Step in Epoch: 8/10, loss: 1.051815152168274
+Step in Epoch: 8/10, loss: 1.02613365650177
+Step in Epoch: 8/10, loss: 1.030789852142334
+Step in Epoch: 8/10, loss: 1.0199356079101562
+Step in Epoch: 8/10, loss: 1.0267677307128906
+Step in Epoch: 8/10, loss: 1.0238927602767944
+Step in Epoch: 8/10, loss: 1.0324516296386719
+Step in Epoch: 8/10, loss: 1.0434778928756714
+Step in Epoch: 8/10, loss: 1.0262365341186523
+Step in Epoch: 8/10, loss: 1.0368303060531616
+Step in Epoch: 8/10, loss: 1.026492953300476
+Step in Epoch: 8/10, loss: 1.0326316356658936
+Step in Epoch: 8/10, loss: 1.0216180086135864
+Step in Epoch: 8/10, loss: 1.0166900157928467
+Step in Epoch: 8/10, loss: 1.036887288093567
+Step in Epoch: 8/10, loss: 1.0162899494171143
+Step in Epoch: 8/10, loss: 1.0318039655685425
+Step in Epoch: 8/10, loss: 1.0471116304397583
+Step in Epoch: 8/10, loss: 1.0258378982543945
+Step in Epoch: 8/10, loss: 1.030437707901001
+Step in Epoch: 8/10, loss: 1.034913420677185
+Step in Epoch: 8/10, loss: 1.0463154315948486
+Step in Epoch: 8/10, loss: 1.0335216522216797
+Step in Epoch: 8/10, loss: 1.0236022472381592
+Step in Epoch: 8/10, loss: 1.03477942943573
+Step in Epoch: 8/10, loss: 1.0154527425765991
+Step in Epoch: 8/10, loss: 1.0158816576004028
+Step in Epoch: 8/10, loss: 1.0337285995483398
+Step in Epoch: 8/10, loss: 1.0383394956588745
+Step in Epoch: 8/10, loss: 1.0388078689575195
+Step in Epoch: 8/10, loss: 1.0517256259918213
+Step in Epoch: 8/10, loss: 1.0223897695541382
+Step in Epoch: 8/10, loss: 1.028150200843811
+Step in Epoch: 8/10, loss: 1.0380526781082153
+Step in Epoch: 8/10, loss: 1.0333634614944458
+Step in Epoch: 8/10, loss: 1.0435316562652588
+Step in Epoch: 8/10, loss: 1.0206326246261597
+Step in Epoch: 8/10, loss: 1.0317246913909912
+Step in Epoch: 8/10, loss: 1.0515916347503662
+Step in Epoch: 8/10, loss: 1.0560669898986816
+Step in Epoch: 8/10, loss: 1.0339300632476807
+Step in Epoch: 8/10, loss: 1.0415184497833252
+Step in Epoch: 8/10, loss: 1.0561094284057617
+Step in Epoch: 8/10, loss: 1.0433319807052612
+Step in Epoch: 8/10, loss: 1.0197056531906128
+Step in Epoch: 8/10, loss: 1.0394026041030884
+Step in Epoch: 8/10, loss: 1.040469765663147
+Step in Epoch: 8/10, loss: 1.051443338394165
+Step in Epoch: 8/10, loss: 1.019116759300232
+Step in Epoch: 8/10, loss: 1.0484412908554077
+Step in Epoch: 8/10, loss: 1.0261257886886597
+Step in Epoch: 8/10, loss: 1.0275003910064697
+Step in Epoch: 8/10, loss: 1.0226562023162842
+Step in Epoch: 8/10, loss: 1.0185858011245728
+Step in Epoch: 8/10, loss: 1.0170509815216064
+Step in Epoch: 8/10, loss: 1.0426384210586548
+Step in Epoch: 8/10, loss: 1.0500744581222534
+Step in Epoch: 8/10, loss: 1.0180338621139526
+Step in Epoch: 8/10, loss: 1.0261504650115967
+Step in Epoch: 8/10, loss: 1.0476253032684326
+Step in Epoch: 8/10, loss: 1.0467305183410645
+Step in Epoch: 8/10, loss: 1.0339391231536865
+Epoch: 8/10, loss: 1.0327329635620117
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:10<05:09, 10.33s/it]Testing:   6%|▋         | 2/31 [00:16<03:54,  8.07s/it]Testing:  10%|▉         | 3/31 [00:23<03:33,  7.64s/it]Testing:  13%|█▎        | 4/31 [00:30<03:16,  7.29s/it]Testing:  16%|█▌        | 5/31 [00:38<03:13,  7.45s/it]Testing:  19%|█▉        | 6/31 [00:46<03:09,  7.59s/it]Testing:  23%|██▎       | 7/31 [00:53<03:02,  7.61s/it]Testing:  26%|██▌       | 8/31 [01:00<02:49,  7.37s/it]Testing:  29%|██▉       | 9/31 [01:07<02:35,  7.06s/it]Testing:  32%|███▏      | 10/31 [01:14<02:30,  7.16s/it]Testing:  35%|███▌      | 11/31 [01:21<02:23,  7.20s/it]Testing:  39%|███▊      | 12/31 [01:28<02:15,  7.15s/it]Testing:  42%|████▏     | 13/31 [01:36<02:10,  7.27s/it]Testing:  45%|████▌     | 14/31 [01:42<01:59,  7.04s/it]Testing:  48%|████▊     | 15/31 [01:49<01:52,  7.03s/it]Testing:  52%|█████▏    | 16/31 [01:57<01:46,  7.11s/it]Testing:  55%|█████▍    | 17/31 [02:04<01:42,  7.30s/it]Testing:  58%|█████▊    | 18/31 [02:12<01:33,  7.22s/it]Testing:  61%|██████▏   | 19/31 [02:19<01:29,  7.43s/it]Testing:  65%|██████▍   | 20/31 [02:27<01:21,  7.45s/it]Testing:  68%|██████▊   | 21/31 [02:34<01:14,  7.41s/it]Testing:  71%|███████   | 22/31 [02:42<01:07,  7.55s/it]Testing:  74%|███████▍  | 23/31 [02:50<01:00,  7.55s/it]Testing:  77%|███████▋  | 24/31 [02:56<00:51,  7.29s/it]Testing:  81%|████████  | 25/31 [03:03<00:43,  7.19s/it]Testing:  84%|████████▍ | 26/31 [03:11<00:36,  7.40s/it]Testing:  87%|████████▋ | 27/31 [03:18<00:29,  7.29s/it]Testing:  90%|█████████ | 28/31 [03:26<00:22,  7.34s/it]Testing:  94%|█████████▎| 29/31 [03:32<00:14,  7.15s/it]Testing:  97%|█████████▋| 30/31 [03:40<00:07,  7.24s/it]Testing: 100%|██████████| 31/31 [03:45<00:00,  6.49s/it]Testing: 100%|██████████| 31/31 [03:45<00:00,  7.27s/it]
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:09<04:35,  9.20s/it]Testing:   6%|▋         | 2/31 [00:16<03:50,  7.95s/it]Testing:  10%|▉         | 3/31 [00:23<03:31,  7.55s/it]Testing:  13%|█▎        | 4/31 [00:30<03:19,  7.37s/it]Testing:  16%|█▌        | 5/31 [00:36<03:03,  7.04s/it]Testing:  19%|█▉        | 6/31 [00:44<02:57,  7.11s/it]Testing:  23%|██▎       | 7/31 [00:51<02:55,  7.29s/it]Testing:  26%|██▌       | 8/31 [00:58<02:45,  7.19s/it]Testing:  29%|██▉       | 9/31 [01:05<02:37,  7.15s/it]Testing:  32%|███▏      | 10/31 [01:13<02:31,  7.22s/it]Testing:  35%|███▌      | 11/31 [01:20<02:22,  7.12s/it]Testing:  39%|███▊      | 12/31 [01:26<02:13,  7.02s/it]Testing:  42%|████▏     | 13/31 [01:34<02:07,  7.07s/it]Testing:  45%|████▌     | 14/31 [01:41<02:01,  7.17s/it]Testing:  48%|████▊     | 15/31 [01:48<01:55,  7.22s/it]Testing:  52%|█████▏    | 16/31 [01:56<01:48,  7.21s/it]Testing:  55%|█████▍    | 17/31 [02:02<01:39,  7.08s/it]Testing:  58%|█████▊    | 18/31 [02:09<01:31,  7.06s/it]Testing:  61%|██████▏   | 19/31 [02:17<01:25,  7.14s/it]Testing:  65%|██████▍   | 20/31 [02:23<01:17,  7.02s/it]Testing:  68%|██████▊   | 21/31 [02:30<01:09,  6.91s/it]Testing:  71%|███████   | 22/31 [02:37<01:02,  6.99s/it]Testing:  74%|███████▍  | 23/31 [02:43<00:54,  6.75s/it]Testing:  77%|███████▋  | 24/31 [02:50<00:47,  6.80s/it]Testing:  81%|████████  | 25/31 [02:57<00:40,  6.78s/it]Testing:  84%|████████▍ | 26/31 [03:04<00:34,  6.94s/it]Testing:  87%|████████▋ | 27/31 [03:11<00:27,  6.98s/it]Testing:  90%|█████████ | 28/31 [03:19<00:21,  7.02s/it]Testing:  94%|█████████▎| 29/31 [03:26<00:14,  7.01s/it]Testing:  97%|█████████▋| 30/31 [03:33<00:07,  7.25s/it]Testing: 100%|██████████| 31/31 [03:37<00:00,  6.15s/it]Testing: 100%|██████████| 31/31 [03:37<00:00,  7.02s/it]
+Vali Combined Loss: 1.0367180679279009, Vali MSE Loss: 0.001844157706176222, Vali MAE Loss: 0.03319484353294109, Vali Contrastive Loss: 1.0016790666887838
+Test Combined loss: 1.0380739440127713, Test MSE Loss: 0.001971807696417955, Test MAE Loss: 0.034430645185647694, Test Contrastive Loss: 1.0016714911307059
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/lastest_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+Step in Epoch: 9/10, loss: 1.0274230241775513
+Step in Epoch: 9/10, loss: 1.0182915925979614
+Step in Epoch: 9/10, loss: 1.0252958536148071
+Step in Epoch: 9/10, loss: 1.022532343864441
+Step in Epoch: 9/10, loss: 1.0287116765975952
+Step in Epoch: 9/10, loss: 1.0309884548187256
+Step in Epoch: 9/10, loss: 1.0428756475448608
+Step in Epoch: 9/10, loss: 1.0430355072021484
+Step in Epoch: 9/10, loss: 1.0388239622116089
+Step in Epoch: 9/10, loss: 1.016994595527649
+Step in Epoch: 9/10, loss: 1.0287153720855713
+Step in Epoch: 9/10, loss: 1.0336030721664429
+Step in Epoch: 9/10, loss: 1.0511178970336914
+Step in Epoch: 9/10, loss: 1.0447406768798828
+Step in Epoch: 9/10, loss: 1.0263704061508179
+Step in Epoch: 9/10, loss: 1.0305054187774658
+Step in Epoch: 9/10, loss: 1.0215330123901367
+Step in Epoch: 9/10, loss: 1.0364563465118408
+Step in Epoch: 9/10, loss: 1.0351439714431763
+Step in Epoch: 9/10, loss: 1.0278396606445312
+Step in Epoch: 9/10, loss: 1.0283116102218628
+Step in Epoch: 9/10, loss: 1.018560767173767
+Step in Epoch: 9/10, loss: 1.0246944427490234
+Step in Epoch: 9/10, loss: 1.0366243124008179
+Step in Epoch: 9/10, loss: 1.0252019166946411
+Step in Epoch: 9/10, loss: 1.0207473039627075
+Step in Epoch: 9/10, loss: 1.0222949981689453
+Step in Epoch: 9/10, loss: 1.043250322341919
+Step in Epoch: 9/10, loss: 1.0368287563323975
+Step in Epoch: 9/10, loss: 1.0253381729125977
+Step in Epoch: 9/10, loss: 1.03299081325531
+Step in Epoch: 9/10, loss: 1.0294586420059204
+Step in Epoch: 9/10, loss: 1.0203741788864136
+Step in Epoch: 9/10, loss: 1.032751441001892
+Step in Epoch: 9/10, loss: 1.0282102823257446
+Step in Epoch: 9/10, loss: 1.0255297422409058
+Step in Epoch: 9/10, loss: 1.0366915464401245
+Step in Epoch: 9/10, loss: 1.0405818223953247
+Step in Epoch: 9/10, loss: 1.0270662307739258
+Step in Epoch: 9/10, loss: 1.0432729721069336
+Step in Epoch: 9/10, loss: 1.045704960823059
+Step in Epoch: 9/10, loss: 1.0429022312164307
+Step in Epoch: 9/10, loss: 1.0342638492584229
+Step in Epoch: 9/10, loss: 1.0197299718856812
+Step in Epoch: 9/10, loss: 1.0367536544799805
+Step in Epoch: 9/10, loss: 1.032077431678772
+Step in Epoch: 9/10, loss: 1.0337340831756592
+Step in Epoch: 9/10, loss: 1.0353609323501587
+Step in Epoch: 9/10, loss: 1.0200880765914917
+Step in Epoch: 9/10, loss: 1.0262727737426758
+Step in Epoch: 9/10, loss: 1.0382277965545654
+Step in Epoch: 9/10, loss: 1.0430212020874023
+Step in Epoch: 9/10, loss: 1.0287998914718628
+Step in Epoch: 9/10, loss: 1.0169925689697266
+Step in Epoch: 9/10, loss: 1.0283334255218506
+Step in Epoch: 9/10, loss: 1.023400902748108
+Step in Epoch: 9/10, loss: 1.0243258476257324
+Step in Epoch: 9/10, loss: 1.0223708152770996
+Step in Epoch: 9/10, loss: 1.035202145576477
+Step in Epoch: 9/10, loss: 1.0171469449996948
+Step in Epoch: 9/10, loss: 1.0363948345184326
+Step in Epoch: 9/10, loss: 1.0222196578979492
+Step in Epoch: 9/10, loss: 1.0167367458343506
+Step in Epoch: 9/10, loss: 1.0248674154281616
+Step in Epoch: 9/10, loss: 1.0216925144195557
+Step in Epoch: 9/10, loss: 1.034296989440918
+Step in Epoch: 9/10, loss: 1.0227144956588745
+Step in Epoch: 9/10, loss: 1.0302449464797974
+Step in Epoch: 9/10, loss: 1.0370190143585205
+Step in Epoch: 9/10, loss: 1.036041021347046
+Step in Epoch: 9/10, loss: 1.0348623991012573
+Step in Epoch: 9/10, loss: 1.0375299453735352
+Step in Epoch: 9/10, loss: 1.0438123941421509
+Step in Epoch: 9/10, loss: 1.0281754732131958
+Step in Epoch: 9/10, loss: 1.016620397567749
+Step in Epoch: 9/10, loss: 1.0418623685836792
+Step in Epoch: 9/10, loss: 1.0308310985565186
+Step in Epoch: 9/10, loss: 1.036116361618042
+Step in Epoch: 9/10, loss: 1.0215579271316528
+Step in Epoch: 9/10, loss: 1.0396689176559448
+Step in Epoch: 9/10, loss: 1.025952696800232
+Step in Epoch: 9/10, loss: 1.0303760766983032
+Step in Epoch: 9/10, loss: 1.0195043087005615
+Step in Epoch: 9/10, loss: 1.0232945680618286
+Step in Epoch: 9/10, loss: 1.019585371017456
+Step in Epoch: 9/10, loss: 1.0360676050186157
+Step in Epoch: 9/10, loss: 1.0462530851364136
+Step in Epoch: 9/10, loss: 1.0174497365951538
+Step in Epoch: 9/10, loss: 1.0231891870498657
+Step in Epoch: 9/10, loss: 1.031484603881836
+Step in Epoch: 9/10, loss: 1.0347398519515991
+Step in Epoch: 9/10, loss: 1.0236718654632568
+Epoch: 9/10, loss: 1.0302100233409717
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:10<05:11, 10.37s/it]Testing:   6%|▋         | 2/31 [00:16<03:55,  8.13s/it]Testing:  10%|▉         | 3/31 [00:23<03:34,  7.64s/it]Testing:  13%|█▎        | 4/31 [00:30<03:18,  7.34s/it]Testing:  16%|█▌        | 5/31 [00:38<03:14,  7.48s/it]Testing:  19%|█▉        | 6/31 [00:46<03:08,  7.54s/it]Testing:  23%|██▎       | 7/31 [00:53<03:02,  7.59s/it]Testing:  26%|██▌       | 8/31 [01:00<02:49,  7.38s/it]Testing:  29%|██▉       | 9/31 [01:07<02:36,  7.10s/it]Testing:  32%|███▏      | 10/31 [01:14<02:32,  7.24s/it]Testing:  35%|███▌      | 11/31 [01:22<02:24,  7.22s/it]Testing:  39%|███▊      | 12/31 [01:29<02:16,  7.19s/it]Testing:  42%|████▏     | 13/31 [01:36<02:11,  7.28s/it]Testing:  45%|████▌     | 14/31 [01:43<01:59,  7.05s/it]Testing:  48%|████▊     | 15/31 [01:50<01:52,  7.04s/it]Testing:  52%|█████▏    | 16/31 [01:57<01:46,  7.08s/it]Testing:  55%|█████▍    | 17/31 [02:05<01:42,  7.34s/it]Testing:  58%|█████▊    | 18/31 [02:12<01:34,  7.28s/it]Testing:  61%|██████▏   | 19/31 [02:20<01:29,  7.46s/it]Testing:  65%|██████▍   | 20/31 [02:28<01:22,  7.54s/it]Testing:  68%|██████▊   | 21/31 [02:35<01:14,  7.46s/it]Testing:  71%|███████   | 22/31 [02:43<01:08,  7.56s/it]Testing:  74%|███████▍  | 23/31 [02:50<01:00,  7.55s/it]Testing:  77%|███████▋  | 24/31 [02:57<00:51,  7.34s/it]Testing:  81%|████████  | 25/31 [03:04<00:43,  7.20s/it]Testing:  84%|████████▍ | 26/31 [03:12<00:36,  7.38s/it]Testing:  87%|████████▋ | 27/31 [03:19<00:29,  7.31s/it]Testing:  90%|█████████ | 28/31 [03:26<00:21,  7.25s/it]Testing:  94%|█████████▎| 29/31 [03:33<00:14,  7.08s/it]Testing:  97%|█████████▋| 30/31 [03:40<00:07,  7.22s/it]Testing: 100%|██████████| 31/31 [03:45<00:00,  6.49s/it]Testing: 100%|██████████| 31/31 [03:45<00:00,  7.28s/it]
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:09<04:50,  9.67s/it]Testing:   6%|▋         | 2/31 [00:16<03:59,  8.27s/it]Testing:  10%|▉         | 3/31 [00:23<03:35,  7.70s/it]Testing:  13%|█▎        | 4/31 [00:31<03:21,  7.45s/it]Testing:  16%|█▌        | 5/31 [00:37<03:05,  7.12s/it]Testing:  19%|█▉        | 6/31 [00:44<02:58,  7.15s/it]Testing:  23%|██▎       | 7/31 [00:52<02:55,  7.31s/it]Testing:  26%|██▌       | 8/31 [00:59<02:45,  7.20s/it]Testing:  29%|██▉       | 9/31 [01:06<02:36,  7.13s/it]Testing:  32%|███▏      | 10/31 [01:13<02:30,  7.15s/it]Testing:  35%|███▌      | 11/31 [01:20<02:20,  7.05s/it]Testing:  39%|███▊      | 12/31 [01:27<02:12,  6.96s/it]Testing:  42%|████▏     | 13/31 [01:34<02:05,  6.97s/it]Testing:  45%|████▌     | 14/31 [01:41<02:01,  7.14s/it]Testing:  48%|████▊     | 15/31 [01:49<01:55,  7.21s/it]Testing:  52%|█████▏    | 16/31 [01:56<01:48,  7.26s/it]Testing:  55%|█████▍    | 17/31 [02:03<01:39,  7.12s/it]Testing:  58%|█████▊    | 18/31 [02:10<01:31,  7.07s/it]Testing:  61%|██████▏   | 19/31 [02:17<01:24,  7.08s/it]Testing:  65%|██████▍   | 20/31 [02:24<01:17,  7.00s/it]Testing:  68%|██████▊   | 21/31 [02:30<01:09,  6.96s/it]Testing:  71%|███████   | 22/31 [02:38<01:03,  7.03s/it]Testing:  74%|███████▍  | 23/31 [02:44<00:54,  6.82s/it]Testing:  77%|███████▋  | 24/31 [02:51<00:48,  6.91s/it]Testing:  81%|████████  | 25/31 [02:58<00:41,  6.86s/it]Testing:  84%|████████▍ | 26/31 [03:05<00:35,  7.03s/it]Testing:  87%|████████▋ | 27/31 [03:12<00:28,  7.08s/it]Testing:  90%|█████████ | 28/31 [03:20<00:21,  7.09s/it]Testing:  94%|█████████▎| 29/31 [03:27<00:14,  7.12s/it]Testing:  97%|█████████▋| 30/31 [03:35<00:07,  7.33s/it]Testing: 100%|██████████| 31/31 [03:38<00:00,  6.19s/it]Testing: 100%|██████████| 31/31 [03:38<00:00,  7.06s/it]
+Vali Combined Loss: 1.0364939381252387, Vali MSE Loss: 0.001837243603149161, Vali MAE Loss: 0.03305300655891149, Vali Contrastive Loss: 1.001603687963178
+Test Combined loss: 1.03767951157465, Test MSE Loss: 0.0019475541559759086, Test MAE Loss: 0.03413636415080247, Test Contrastive Loss: 1.0015955932678715
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/lastest_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+Step in Epoch: 10/10, loss: 1.0275324583053589
+Step in Epoch: 10/10, loss: 1.0176880359649658
+Step in Epoch: 10/10, loss: 1.0292761325836182
+Step in Epoch: 10/10, loss: 1.0151009559631348
+Step in Epoch: 10/10, loss: 1.0287412405014038
+Step in Epoch: 10/10, loss: 1.0272985696792603
+Step in Epoch: 10/10, loss: 1.044540286064148
+Step in Epoch: 10/10, loss: 1.0457321405410767
+Step in Epoch: 10/10, loss: 1.0455543994903564
+Step in Epoch: 10/10, loss: 1.0198941230773926
+Step in Epoch: 10/10, loss: 1.0269571542739868
+Step in Epoch: 10/10, loss: 1.0290639400482178
+Step in Epoch: 10/10, loss: 1.0471104383468628
+Step in Epoch: 10/10, loss: 1.0400904417037964
+Step in Epoch: 10/10, loss: 1.0261651277542114
+Step in Epoch: 10/10, loss: 1.0273691415786743
+Step in Epoch: 10/10, loss: 1.0202953815460205
+Step in Epoch: 10/10, loss: 1.0325658321380615
+Step in Epoch: 10/10, loss: 1.0299535989761353
+Step in Epoch: 10/10, loss: 1.0273879766464233
+Step in Epoch: 10/10, loss: 1.0243988037109375
+Step in Epoch: 10/10, loss: 1.018175721168518
+Step in Epoch: 10/10, loss: 1.0225203037261963
+Step in Epoch: 10/10, loss: 1.0348676443099976
+Step in Epoch: 10/10, loss: 1.0252856016159058
+Step in Epoch: 10/10, loss: 1.020048975944519
+Step in Epoch: 10/10, loss: 1.019567608833313
+Step in Epoch: 10/10, loss: 1.0423004627227783
+Step in Epoch: 10/10, loss: 1.0390417575836182
+Step in Epoch: 10/10, loss: 1.0265741348266602
+Step in Epoch: 10/10, loss: 1.0284104347229004
+Step in Epoch: 10/10, loss: 1.0316627025604248
+Step in Epoch: 10/10, loss: 1.019554615020752
+Step in Epoch: 10/10, loss: 1.03372323513031
+Step in Epoch: 10/10, loss: 1.0282803773880005
+Step in Epoch: 10/10, loss: 1.029070258140564
+Step in Epoch: 10/10, loss: 1.0376243591308594
+Step in Epoch: 10/10, loss: 1.0419986248016357
+Step in Epoch: 10/10, loss: 1.026706337928772
+Step in Epoch: 10/10, loss: 1.0428931713104248
+Step in Epoch: 10/10, loss: 1.045189380645752
+Step in Epoch: 10/10, loss: 1.0436286926269531
+Step in Epoch: 10/10, loss: 1.0350764989852905
+Step in Epoch: 10/10, loss: 1.0207175016403198
+Step in Epoch: 10/10, loss: 1.0349284410476685
+Step in Epoch: 10/10, loss: 1.0322684049606323
+Step in Epoch: 10/10, loss: 1.0337992906570435
+Step in Epoch: 10/10, loss: 1.0318329334259033
+Step in Epoch: 10/10, loss: 1.0206468105316162
+Step in Epoch: 10/10, loss: 1.0247501134872437
+Step in Epoch: 10/10, loss: 1.045083999633789
+Step in Epoch: 10/10, loss: 1.048086404800415
+Step in Epoch: 10/10, loss: 1.0329856872558594
+Step in Epoch: 10/10, loss: 1.0196025371551514
+Step in Epoch: 10/10, loss: 1.0266939401626587
+Step in Epoch: 10/10, loss: 1.0258437395095825
+Step in Epoch: 10/10, loss: 1.0325803756713867
+Step in Epoch: 10/10, loss: 1.0230275392532349
+Step in Epoch: 10/10, loss: 1.0290319919586182
+Step in Epoch: 10/10, loss: 1.0159287452697754
+Step in Epoch: 10/10, loss: 1.0379270315170288
+Step in Epoch: 10/10, loss: 1.029998540878296
+Step in Epoch: 10/10, loss: 1.0230966806411743
+Step in Epoch: 10/10, loss: 1.0262221097946167
+Step in Epoch: 10/10, loss: 1.022983431816101
+Step in Epoch: 10/10, loss: 1.0347356796264648
+Step in Epoch: 10/10, loss: 1.0301953554153442
+Step in Epoch: 10/10, loss: 1.02967369556427
+Step in Epoch: 10/10, loss: 1.042280673980713
+Step in Epoch: 10/10, loss: 1.0299261808395386
+Step in Epoch: 10/10, loss: 1.032608985900879
+Step in Epoch: 10/10, loss: 1.0410317182540894
+Step in Epoch: 10/10, loss: 1.0406080484390259
+Step in Epoch: 10/10, loss: 1.0248541831970215
+Step in Epoch: 10/10, loss: 1.019944667816162
+Step in Epoch: 10/10, loss: 1.0434843301773071
+Step in Epoch: 10/10, loss: 1.0279717445373535
+Step in Epoch: 10/10, loss: 1.0328469276428223
+Step in Epoch: 10/10, loss: 1.0230299234390259
+Step in Epoch: 10/10, loss: 1.0456042289733887
+Step in Epoch: 10/10, loss: 1.02043616771698
+Step in Epoch: 10/10, loss: 1.0259044170379639
+Step in Epoch: 10/10, loss: 1.015687108039856
+Step in Epoch: 10/10, loss: 1.0261858701705933
+Step in Epoch: 10/10, loss: 1.0241612195968628
+Step in Epoch: 10/10, loss: 1.0342485904693604
+Step in Epoch: 10/10, loss: 1.050053596496582
+Step in Epoch: 10/10, loss: 1.0179438591003418
+Step in Epoch: 10/10, loss: 1.0194463729858398
+Step in Epoch: 10/10, loss: 1.0288392305374146
+Step in Epoch: 10/10, loss: 1.0308024883270264
+Step in Epoch: 10/10, loss: 1.0225622653961182
+Epoch: 10/10, loss: 1.0301958788996157
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:10<05:05, 10.19s/it]Testing:   6%|▋         | 2/31 [00:16<03:53,  8.04s/it]Testing:  10%|▉         | 3/31 [00:23<03:31,  7.57s/it]Testing:  13%|█▎        | 4/31 [00:30<03:16,  7.29s/it]Testing:  16%|█▌        | 5/31 [00:38<03:16,  7.57s/it]Testing:  19%|█▉        | 6/31 [00:46<03:10,  7.61s/it]Testing:  23%|██▎       | 7/31 [00:54<03:03,  7.63s/it]Testing:  26%|██▌       | 8/31 [01:00<02:49,  7.38s/it]Testing:  29%|██▉       | 9/31 [01:07<02:35,  7.06s/it]Testing:  32%|███▏      | 10/31 [01:14<02:31,  7.21s/it]Testing:  35%|███▌      | 11/31 [01:21<02:22,  7.12s/it]Testing:  39%|███▊      | 12/31 [01:28<02:14,  7.10s/it]Testing:  42%|████▏     | 13/31 [01:36<02:10,  7.26s/it]Testing:  45%|████▌     | 14/31 [01:42<01:59,  7.04s/it]Testing:  48%|████▊     | 15/31 [01:49<01:51,  6.99s/it]Testing:  52%|█████▏    | 16/31 [01:56<01:45,  7.00s/it]Testing:  55%|█████▍    | 17/31 [02:04<01:40,  7.18s/it]Testing:  58%|█████▊    | 18/31 [02:11<01:32,  7.09s/it]Testing:  61%|██████▏   | 19/31 [02:19<01:27,  7.32s/it]Testing:  65%|██████▍   | 20/31 [02:26<01:22,  7.46s/it]Testing:  68%|██████▊   | 21/31 [02:34<01:14,  7.41s/it]Testing:  71%|███████   | 22/31 [02:42<01:08,  7.56s/it]Testing:  74%|███████▍  | 23/31 [02:49<01:00,  7.54s/it]Testing:  77%|███████▋  | 24/31 [02:56<00:51,  7.31s/it]Testing:  81%|████████  | 25/31 [03:03<00:43,  7.20s/it]Testing:  84%|████████▍ | 26/31 [03:11<00:36,  7.38s/it]Testing:  87%|████████▋ | 27/31 [03:18<00:29,  7.31s/it]Testing:  90%|█████████ | 28/31 [03:25<00:22,  7.34s/it]Testing:  94%|█████████▎| 29/31 [03:32<00:14,  7.18s/it]Testing:  97%|█████████▋| 30/31 [03:40<00:07,  7.33s/it]Testing: 100%|██████████| 31/31 [03:44<00:00,  6.56s/it]Testing: 100%|██████████| 31/31 [03:45<00:00,  7.27s/it]
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Testing:   3%|▎         | 1/31 [00:09<04:52,  9.75s/it]Testing:   6%|▋         | 2/31 [00:16<03:56,  8.17s/it]Testing:  10%|▉         | 3/31 [00:23<03:33,  7.64s/it]Testing:  13%|█▎        | 4/31 [00:30<03:19,  7.40s/it]Testing:  16%|█▌        | 5/31 [00:37<03:01,  6.99s/it]Testing:  19%|█▉        | 6/31 [00:44<02:54,  6.98s/it]Testing:  23%|██▎       | 7/31 [00:51<02:53,  7.22s/it]Testing:  26%|██▌       | 8/31 [00:58<02:44,  7.15s/it]Testing:  29%|██▉       | 9/31 [01:05<02:34,  7.01s/it]Testing:  32%|███▏      | 10/31 [01:12<02:29,  7.13s/it]Testing:  35%|███▌      | 11/31 [01:19<02:20,  7.02s/it]Testing:  39%|███▊      | 12/31 [01:26<02:11,  6.91s/it]Testing:  42%|████▏     | 13/31 [01:33<02:04,  6.91s/it]Testing:  45%|████▌     | 14/31 [01:40<02:01,  7.12s/it]Testing:  48%|████▊     | 15/31 [01:48<01:55,  7.21s/it]Testing:  52%|█████▏    | 16/31 [01:55<01:48,  7.26s/it]Testing:  55%|█████▍    | 17/31 [02:02<01:38,  7.07s/it]Testing:  58%|█████▊    | 18/31 [02:09<01:30,  6.97s/it]Testing:  61%|██████▏   | 19/31 [02:15<01:23,  6.97s/it]Testing:  65%|██████▍   | 20/31 [02:22<01:15,  6.89s/it]Testing:  68%|██████▊   | 21/31 [02:29<01:07,  6.77s/it]Testing:  71%|███████   | 22/31 [02:36<01:01,  6.80s/it]Testing:  74%|███████▍  | 23/31 [02:42<00:52,  6.56s/it]Testing:  77%|███████▋  | 24/31 [02:48<00:46,  6.64s/it]Testing:  81%|████████  | 25/31 [02:55<00:39,  6.58s/it]Testing:  84%|████████▍ | 26/31 [03:02<00:33,  6.74s/it]Testing:  87%|████████▋ | 27/31 [03:09<00:27,  6.82s/it]Testing:  90%|█████████ | 28/31 [03:16<00:20,  6.88s/it]Testing:  94%|█████████▎| 29/31 [03:23<00:13,  6.90s/it]Testing:  97%|█████████▋| 30/31 [03:31<00:07,  7.16s/it]Testing: 100%|██████████| 31/31 [03:34<00:00,  6.07s/it]Testing: 100%|██████████| 31/31 [03:34<00:00,  6.93s/it]
+Vali Combined Loss: 1.0366519819886493, Vali MSE Loss: 0.001967922004207693, Vali MAE Loss: 0.03315275897824756, Vali Contrastive Loss: 1.0015313010061941
+Test Combined loss: 1.0377486025214628, Test MSE Loss: 0.0021036137293446527, Test MAE Loss: 0.034122059354419434, Test Contrastive Loss: 1.0015229294376988
+Model saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/lastest_model.pth
+Tokenizer saved successfully to /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/tokenizer
+DONE {"seconds": 12022.4, "peak_gpu_mib": 3688.5}
+Data Loaded: TRAIN: 916, VALI: 306, TEST: 305 [split: by index (6:2:2, shuffle=True)]
+Some weights of RobertaModel were not initialized from the model checkpoint at /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/shared/hf_pinned/roberta-base and are newly initialized: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Loading weights from local directory
+Model loaded successfully from /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t70_full_zip_s0_stage1_shuf/model/best_model.pth
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Token indices sequence length is longer than the specified maximum sequence length for this model (727 > 512). Running this sequence through the model will result in indexing errors
+Testing:   3%|▎         | 1/31 [00:18<09:26, 18.89s/it]Testing:   6%|▋         | 2/31 [00:28<06:23, 13.21s/it]Testing:  10%|▉         | 3/31 [00:37<05:23, 11.54s/it]Testing:  13%|█▎        | 4/31 [00:46<04:41, 10.43s/it]Testing:  16%|█▌        | 5/31 [00:54<04:09,  9.58s/it]Testing:  19%|█▉        | 6/31 [01:04<03:59,  9.59s/it]Testing:  23%|██▎       | 7/31 [01:14<03:55,  9.80s/it]Testing:  26%|██▌       | 8/31 [01:22<03:37,  9.44s/it]Testing:  29%|██▉       | 9/31 [01:32<03:26,  9.37s/it]Testing:  32%|███▏      | 10/31 [01:41<03:17,  9.40s/it]Testing:  35%|███▌      | 11/31 [01:50<03:04,  9.23s/it]Testing:  39%|███▊      | 12/31 [01:58<02:50,  8.98s/it]Testing:  42%|████▏     | 13/31 [02:08<02:45,  9.21s/it]Testing:  45%|████▌     | 14/31 [02:17<02:36,  9.20s/it]Testing:  48%|████▊     | 15/31 [02:27<02:27,  9.24s/it]Testing:  52%|█████▏    | 16/31 [02:36<02:18,  9.26s/it]Testing:  55%|█████▍    | 17/31 [02:45<02:08,  9.18s/it]Testing:  58%|█████▊    | 18/31 [02:54<01:59,  9.21s/it]Testing:  61%|██████▏   | 19/31 [03:03<01:49,  9.16s/it]Testing:  65%|██████▍   | 20/31 [03:11<01:36,  8.78s/it]Testing:  68%|██████▊   | 21/31 [03:19<01:24,  8.47s/it]Testing:  71%|███████   | 22/31 [03:27<01:14,  8.33s/it]Testing:  74%|███████▍  | 23/31 [03:34<01:03,  7.96s/it]Testing:  77%|███████▋  | 24/31 [03:42<00:55,  7.92s/it]Testing:  81%|████████  | 25/31 [03:49<00:46,  7.80s/it]Testing:  84%|████████▍ | 26/31 [03:58<00:40,  8.03s/it]Testing:  87%|████████▋ | 27/31 [04:06<00:31,  7.94s/it]Testing:  90%|█████████ | 28/31 [04:14<00:23,  7.99s/it]Testing:  94%|█████████▎| 29/31 [04:22<00:16,  8.02s/it]Testing:  97%|█████████▋| 30/31 [04:31<00:08,  8.39s/it]Testing: 100%|██████████| 31/31 [04:35<00:00,  7.03s/it]Testing: 100%|██████████| 31/31 [04:35<00:00,  8.90s/it]
+EXPORT {"upstream_mse": 0.0018607501970467483, "upstream_mae": 0.032628927266084205, "n": 305, "n_batches": 31, "eval_seconds": 275.8, "peak_gpu_mib": 4478.9}
+{
+ "model": {
+  "mse_batch_mean": 0.001860750197046748,
+  "mae_batch_mean": 0.032628927266084205,
+  "mse_example_mean": 0.001842479735055652,
+  "mae_example_mean": 0.03236962608201672,
+  "n": 305,
+  "n_batches": 31
+ },
+ "persistence_last_bar": {
+  "mse_batch_mean": 0.0003747755241295181,
+  "mae_batch_mean": 0.012124591783789329,
+  "mse_example_mean": 0.0003741346897501367,
+  "mae_example_mean": 0.012088748985468117,
+  "n": 305,
+  "n_batches": 31
+ },
+ "upstream_mse": 0.0018607501970467483,
+ "upstream_mae": 0.032628927266084205,
+ "abs_diff_mse_vs_upstream": 2.168404344971009e-19,
+ "abs_diff_mae_vs_upstream": 0.0,
+ "shapes": {
+  "pred": [
+   305,
+   4,
+   70
+  ],
+  "target": [
+   305,
+   4,
+   70
+  ],
+  "seq": [
+   305,
+   4,
+   70
+  ]
+ },
+ "by_event_type": {
+  "1": {
+   "n": 116,
+   "mse_example_mean": 0.0017013155147093464
+  },
+  "2": {
+   "n": 38,
+   "mse_example_mean": 0.002207459236377931
+  },
+  "3": {
+   "n": 43,
+   "mse_example_mean": 0.002117204422875585
+  },
+  "4": {
+   "n": 24,
+   "mse_example_mean": 0.001034675360324051
+  },
+  "5": {
+   "n": 42,
+   "mse_example_mean": 0.001854004297626605
+  },
+  "6": {
+   "n": 42,
+   "mse_example_mean": 0.002070954504085323
+  }
+ }
+}
+END 2026-11-24T10:35:51Z

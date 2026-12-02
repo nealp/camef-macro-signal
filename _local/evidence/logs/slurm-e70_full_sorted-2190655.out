@@ -1,0 +1,74 @@
+RUN mode=eval len=70 order=sorted seed=- init=- code=49d1f55a4c9dceb2c8e81db943545b289bfe9957 host=gypsum-gpu140 start=2026-11-24T02:04:26Z
+NVIDIA GeForce GTX 1080 Ti, 11264 MiB
+LAUNCH {"seed": null, "listdir": "sorted", "moment_init": null, "script": "test.py", "argv": ["--checkpoint", "/scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/assets/checkpoints/CAMEF_SP500_Len70/best_model.pth", "--bert-model", "/scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/shared/hf_pinned/roberta-base", "--gpt-model", "/scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/shared/hf_pinned/gpt2", "--moment-model", "/scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/shared/hf_pinned/MOMENT-1-large", "--event-dir", "data/event", "--series-dir", "data/series", "--series-id", "SP500", "--seq-len", "70", "--pred-len", "70", "--batch-size", "10", "--split", "test"], "python": "3.11.9", "torch": "2.3.0+cu121", "cuda": "12.1", "gpu": "NVIDIA GeForce GTX 1080 Ti", "host": "gypsum-gpu140", "time": "2026-11-24 02:04:29 +0000"}
+Data Loaded: TRAIN: 916, VALI: 306, TEST: 305 [split: by index (6:2:2, shuffle=False)]
+Some weights of RobertaModel were not initialized from the model checkpoint at /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/shared/hf_pinned/roberta-base and are newly initialized: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Loading weights from local directory
+Model loaded successfully from /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/assets/checkpoints/CAMEF_SP500_Len70/best_model.pth
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Token indices sequence length is longer than the specified maximum sequence length for this model (651 > 512). Running this sequence through the model will result in indexing errors
+Testing:   3%|▎         | 1/31 [00:12<06:13, 12.46s/it]Testing:   6%|▋         | 2/31 [00:19<04:24,  9.11s/it]Testing:  10%|▉         | 3/31 [00:26<03:52,  8.31s/it]Testing:  13%|█▎        | 4/31 [00:33<03:26,  7.66s/it]Testing:  16%|█▌        | 5/31 [00:40<03:11,  7.37s/it]Testing:  19%|█▉        | 6/31 [00:46<02:59,  7.16s/it]Testing:  23%|██▎       | 7/31 [00:53<02:49,  7.06s/it]Testing:  26%|██▌       | 8/31 [01:00<02:41,  7.00s/it]Testing:  29%|██▉       | 9/31 [01:07<02:35,  7.06s/it]Testing:  32%|███▏      | 10/31 [01:14<02:25,  6.94s/it]Testing:  35%|███▌      | 11/31 [01:20<02:15,  6.80s/it]Testing:  39%|███▊      | 12/31 [01:26<02:03,  6.49s/it]Testing:  42%|████▏     | 13/31 [01:33<01:57,  6.51s/it]Testing:  45%|████▌     | 14/31 [01:39<01:48,  6.37s/it]Testing:  48%|████▊     | 15/31 [01:45<01:41,  6.35s/it]Testing:  52%|█████▏    | 16/31 [01:52<01:36,  6.43s/it]Testing:  55%|█████▍    | 17/31 [01:59<01:32,  6.63s/it]Testing:  58%|█████▊    | 18/31 [02:06<01:26,  6.68s/it]Testing:  61%|██████▏   | 19/31 [02:13<01:21,  6.77s/it]Testing:  65%|██████▍   | 20/31 [02:19<01:14,  6.75s/it]Testing:  68%|██████▊   | 21/31 [02:26<01:07,  6.78s/it]Testing:  71%|███████   | 22/31 [02:33<01:02,  6.93s/it]Testing:  74%|███████▍  | 23/31 [02:40<00:53,  6.75s/it]Testing:  77%|███████▋  | 24/31 [02:46<00:46,  6.69s/it]Testing:  81%|████████  | 25/31 [02:53<00:39,  6.64s/it]Testing:  84%|████████▍ | 26/31 [03:00<00:34,  6.90s/it]Testing:  87%|████████▋ | 27/31 [03:07<00:27,  6.93s/it]Testing:  90%|█████████ | 28/31 [03:15<00:21,  7.04s/it]Testing:  94%|█████████▎| 29/31 [03:22<00:14,  7.06s/it]Testing:  97%|█████████▋| 30/31 [03:29<00:07,  7.01s/it]Testing: 100%|██████████| 31/31 [03:33<00:00,  6.08s/it]Testing: 100%|██████████| 31/31 [03:33<00:00,  6.88s/it]
+Evaluation results: Combined=1.0197926087256681, MSE=0.0004895803062577352, MAE=0.01608596577691279, Contrastive=1.0032170626424974
+DONE {"seconds": 267.8, "peak_gpu_mib": 4478.9}
+Data Loaded: TRAIN: 916, VALI: 306, TEST: 305 [split: by index (6:2:2, shuffle=False)]
+Some weights of RobertaModel were not initialized from the model checkpoint at /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/shared/hf_pinned/roberta-base and are newly initialized: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Loading weights from local directory
+Model loaded successfully from /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/assets/checkpoints/CAMEF_SP500_Len70/best_model.pth
+Testing:   0%|          | 0/31 [00:00<?, ?it/s]Token indices sequence length is longer than the specified maximum sequence length for this model (651 > 512). Running this sequence through the model will result in indexing errors
+Testing:   3%|▎         | 1/31 [00:12<06:03, 12.13s/it]Testing:   6%|▋         | 2/31 [00:19<04:22,  9.06s/it]Testing:  10%|▉         | 3/31 [00:26<03:50,  8.25s/it]Testing:  13%|█▎        | 4/31 [00:33<03:26,  7.63s/it]Testing:  16%|█▌        | 5/31 [00:39<03:10,  7.34s/it]Testing:  19%|█▉        | 6/31 [00:46<02:59,  7.19s/it]Testing:  23%|██▎       | 7/31 [00:53<02:49,  7.07s/it]Testing:  26%|██▌       | 8/31 [01:00<02:40,  6.98s/it]Testing:  29%|██▉       | 9/31 [01:07<02:35,  7.05s/it]Testing:  32%|███▏      | 10/31 [01:14<02:24,  6.90s/it]Testing:  35%|███▌      | 11/31 [01:20<02:15,  6.79s/it]Testing:  39%|███▊      | 12/31 [01:26<02:03,  6.52s/it]Testing:  42%|████▏     | 13/31 [01:33<01:57,  6.54s/it]Testing:  45%|████▌     | 14/31 [01:39<01:48,  6.41s/it]Testing:  48%|████▊     | 15/31 [01:45<01:42,  6.38s/it]Testing:  52%|█████▏    | 16/31 [01:52<01:36,  6.41s/it]Testing:  55%|█████▍    | 17/31 [01:59<01:32,  6.59s/it]Testing:  58%|█████▊    | 18/31 [02:05<01:26,  6.68s/it]Testing:  61%|██████▏   | 19/31 [02:12<01:20,  6.75s/it]Testing:  65%|██████▍   | 20/31 [02:19<01:14,  6.75s/it]Testing:  68%|██████▊   | 21/31 [02:26<01:08,  6.81s/it]Testing:  71%|███████   | 22/31 [02:33<01:02,  6.94s/it]Testing:  74%|███████▍  | 23/31 [02:40<00:54,  6.79s/it]Testing:  77%|███████▋  | 24/31 [02:46<00:46,  6.71s/it]Testing:  81%|████████  | 25/31 [02:53<00:40,  6.67s/it]Testing:  84%|████████▍ | 26/31 [03:00<00:34,  6.93s/it]Testing:  87%|████████▋ | 27/31 [03:07<00:27,  6.97s/it]Testing:  90%|█████████ | 28/31 [03:15<00:21,  7.04s/it]Testing:  94%|█████████▎| 29/31 [03:22<00:14,  7.05s/it]Testing:  97%|█████████▋| 30/31 [03:29<00:06,  7.00s/it]Testing: 100%|██████████| 31/31 [03:32<00:00,  6.05s/it]Testing: 100%|██████████| 31/31 [03:33<00:00,  6.87s/it]
+EXPORT {"upstream_mse": 0.0004895803062577352, "upstream_mae": 0.01608596577691279, "n": 305, "n_batches": 31, "eval_seconds": 213.0, "peak_gpu_mib": 4478.9}
+{
+ "model": {
+  "mse_batch_mean": 0.0004895803062577353,
+  "mae_batch_mean": 0.016085965776912788,
+  "mse_example_mean": 0.000495515697717623,
+  "mae_example_mean": 0.016208844989938357,
+  "n": 305,
+  "n_batches": 31
+ },
+ "persistence_last_bar": {
+  "mse_batch_mean": 0.00027105098575222697,
+  "mae_batch_mean": 0.010476547330542308,
+  "mse_example_mean": 0.00027493821427370367,
+  "mae_example_mean": 0.010565562502689222,
+  "n": 305,
+  "n_batches": 31
+ },
+ "upstream_mse": 0.0004895803062577352,
+ "upstream_mae": 0.01608596577691279,
+ "abs_diff_mse_vs_upstream": 1.0842021724855044e-19,
+ "abs_diff_mae_vs_upstream": 3.469446951953614e-18,
+ "shapes": {
+  "pred": [
+   305,
+   4,
+   70
+  ],
+  "target": [
+   305,
+   4,
+   70
+  ],
+  "seq": [
+   305,
+   4,
+   70
+  ]
+ },
+ "by_event_type": {
+  "3": {
+   "n": 106,
+   "mse_example_mean": 0.0007953635557929008
+  },
+  "4": {
+   "n": 125,
+   "mse_example_mean": 0.00043681139847489886
+  },
+  "5": {
+   "n": 74,
+   "mse_example_mean": 0.00016516656865493446
+  }
+ }
+}
+END 2026-11-24T02:13:29Z

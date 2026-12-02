@@ -1,0 +1,9 @@
+# Authors' CAMEF data archive (no license; not redistributed). Download link + SHA-256 in reproduction_records/ASSETS.md
+_local/data/dataset.zip
+# Prediction/embedding arrays contain targets/inputs derived from the authors' price data
+*.npz
+# Upstream CAMEF code has no license; patches against it stay local
+patches/
+.DS_Store
+__pycache__/
+*.pyc

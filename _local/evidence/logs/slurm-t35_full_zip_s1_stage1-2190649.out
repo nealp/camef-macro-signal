@@ -1,0 +1,50 @@
+RUN mode=train len=35 order=zip seed=1 init=stage1 code=49d1f55a4c9dceb2c8e81db943545b289bfe9957 host=gypsum-gpu124 start=2026-11-24T02:03:52Z
+NVIDIA GeForce GTX 1080 Ti, 11264 MiB
+LAUNCH {"seed": 1, "listdir": "zip", "moment_init": "/scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/assets/derived/moment_stage1.pt", "script": "train.py", "argv": ["--bert-model", "/scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/shared/hf_pinned/roberta-base", "--gpt-model", "/scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/shared/hf_pinned/gpt2", "--moment-model", "/scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/shared/hf_pinned/MOMENT-1-large", "--event-dir", "data/event", "--series-dir", "data/series", "--series-id", "SP500", "--seq-len", "35", "--pred-len", "35", "--batch-size", "10", "--epochs", "10", "--output-path", "/scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/runs/t35_full_zip_s1_stage1/model"], "python": "3.11.9", "torch": "2.3.0+cu121", "cuda": "12.1", "gpu": "NVIDIA GeForce GTX 1080 Ti", "host": "gypsum-gpu124", "time": "2026-11-24 02:03:58 +0000"}
+Data Loaded: TRAIN: 916, VALI: 306, TEST: 305 [split: by index (6:2:2, shuffle=False)]
+Some weights of RobertaModel were not initialized from the model checkpoint at /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/shared/hf_pinned/roberta-base and are newly initialized: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Loading weights from local directory
+MOMENT_INIT /scratch3/workspace/pwittawatola_umass_edu-eventtslm-repro/camef/assets/derived/moment_stage1.pt
+Token indices sequence length is longer than the specified maximum sequence length for this model (684 > 512). Running this sequence through the model will result in indexing errors
+Step in Epoch: 1/10, loss: 5.513278961181641
+Step in Epoch: 1/10, loss: 7.174481391906738
+Step in Epoch: 1/10, loss: 4.525428771972656
+Step in Epoch: 1/10, loss: 2.0994882583618164
+Step in Epoch: 1/10, loss: 2.8098771572113037
+Step in Epoch: 1/10, loss: 3.190585136413574
+Step in Epoch: 1/10, loss: 2.4779374599456787
+Step in Epoch: 1/10, loss: 2.4256138801574707
+Step in Epoch: 1/10, loss: 2.6359310150146484
+Step in Epoch: 1/10, loss: 3.29398775100708
+Step in Epoch: 1/10, loss: 3.560126781463623
+Step in Epoch: 1/10, loss: 3.7412467002868652
+Step in Epoch: 1/10, loss: 3.4584200382232666
+Step in Epoch: 1/10, loss: 3.2377283573150635
+Step in Epoch: 1/10, loss: 2.9947524070739746
+Step in Epoch: 1/10, loss: 2.866657257080078
+Step in Epoch: 1/10, loss: 2.9489712715148926
+Step in Epoch: 1/10, loss: 2.985739231109619
+Step in Epoch: 1/10, loss: 2.7775418758392334
+Step in Epoch: 1/10, loss: 2.580170154571533
+Step in Epoch: 1/10, loss: 2.490143299102783
+Step in Epoch: 1/10, loss: 2.494887351989746
+Step in Epoch: 1/10, loss: 2.700983762741089
+Step in Epoch: 1/10, loss: 2.704709053039551
+Step in Epoch: 1/10, loss: 2.5447003841400146
+Step in Epoch: 1/10, loss: 2.360623836517334
+Step in Epoch: 1/10, loss: 2.440871238708496
+Step in Epoch: 1/10, loss: 2.3282365798950195
+Step in Epoch: 1/10, loss: 2.265749454498291
+Step in Epoch: 1/10, loss: 2.1985669136047363
+Step in Epoch: 1/10, loss: 2.028658151626587
+Step in Epoch: 1/10, loss: 1.8790324926376343
+Step in Epoch: 1/10, loss: 1.8034489154815674
+Step in Epoch: 1/10, loss: 1.6783555746078491
+Step in Epoch: 1/10, loss: 1.5788861513137817
+Step in Epoch: 1/10, loss: 1.4725925922393799
+Step in Epoch: 1/10, loss: 1.2611370086669922
+Step in Epoch: 1/10, loss: 1.4594768285751343
+Step in Epoch: 1/10, loss: 1.2266184091567993
+Step in Epoch: 1/10, loss: 1.175430417060852
+[2026-11-24T02:33:47.339] error: *** JOB 2190649 ON gypsum-gpu124 CANCELLED AT 2026-11-24T02:33:47 DUE to SIGNAL Terminated ***

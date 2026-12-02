@@ -1,0 +1,53 @@
+{
+ "model": {
+  "mse_batch_mean": 0.006375569660806654,
+  "mae_batch_mean": 0.05687682002228615,
+  "mse_example_mean": 0.006409847011284821,
+  "mae_example_mean": 0.05682961847930522,
+  "n": 305,
+  "n_batches": 31
+ },
+ "persistence_last_bar": {
+  "mse_batch_mean": 0.0002171789896804947,
+  "mae_batch_mean": 0.009462637284771482,
+  "mse_example_mean": 0.00022031934435241113,
+  "mae_example_mean": 0.009544385785864574,
+  "n": 305,
+  "n_batches": 31
+ },
+ "upstream_mse": 0.006375569660806655,
+ "upstream_mae": 0.05687682002228615,
+ "abs_diff_mse_vs_upstream": 8.673617379884035e-19,
+ "abs_diff_mae_vs_upstream": 0.0,
+ "shapes": {
+  "pred": [
+   305,
+   4,
+   35
+  ],
+  "target": [
+   305,
+   4,
+   35
+  ],
+  "seq": [
+   305,
+   4,
+   35
+  ]
+ },
+ "by_event_type": {
+  "3": {
+   "n": 106,
+   "mse_example_mean": 0.007312429196047546
+  },
+  "4": {
+   "n": 125,
+   "mse_example_mean": 0.005112735132888662
+  },
+  "5": {
+   "n": 74,
+   "mse_example_mean": 0.007308026379050644
+  }
+ }
+}

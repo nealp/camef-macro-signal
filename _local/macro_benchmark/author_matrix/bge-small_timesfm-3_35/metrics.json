@@ -1,0 +1,63 @@
+{
+  "archive_sha256": "1ed2278b9ebc1fe1954af15d305168e0ac7f7b21db3bff0803d89c93cee6c545",
+  "horizon": 35,
+  "encoder": "BAAI/bge-small-en-v1.5",
+  "encoder_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "backbone": "google/timesfm-3.0-pytorch",
+  "backbone_revision": "43046b85ec22d584a13f8098c2ed39c889e129c2",
+  "split": "CAMEF README positional split",
+  "split_limitations": "Event types are unevenly distributed, dates overlap across splits, and document availability at forecast time is unverified.",
+  "wrong_text_cross_two_year_period_counts": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+  ],
+  "pooling": "CLS token",
+  "token_limit": 512,
+  "truncated_documents": 988,
+  "documents_checked_for_truncation": 1527,
+  "text_dimension_after_projection": 32,
+  "counts": [
+    916,
+    306,
+    305
+  ],
+  "validation_mse_and_alpha": {
+    "no_text": [
+      0.00028668901309171344,
+      1000.0
+    ],
+    "correct_text": [
+      0.00029140759763847407,
+      1000.0
+    ]
+  },
+  "test_mse": {
+    "persistence": 0.0003169213106842553,
+    "raw_backbone": 0.00033318785164574544,
+    "no_text": 0.0003161322472189566,
+    "correct_text": 0.00031250088143054304,
+    "wrong_text_0": 0.00031631101265974646,
+    "wrong_text_1": 0.0003146265995481403,
+    "wrong_text_2": 0.0003213311812828149,
+    "wrong_text_3": 0.0003159905033647227,
+    "wrong_text_4": 0.00031444488685806776,
+    "wrong_text_5": 0.0003169880420423284,
+    "wrong_text_6": 0.00031695634250328904,
+    "wrong_text_7": 0.00031873930377594636,
+    "wrong_text_8": 0.00031304793554326444,
+    "wrong_text_9": 0.0003169892015661893
+  },
+  "camef_reference_test_mse": {
+    "released_camef": 0.0004729724390061358,
+    "camef_full_30_epoch_seed_mean": 0.0007991150280030387,
+    "camef_notext_30_epoch_seed_mean": 0.0007455777146003992
+  }
+}
